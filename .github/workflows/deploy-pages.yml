@@ -1,0 +1,86 @@
+# Deploy the static site to GitHub Pages (custom domain 2026.freetoolsassociation.com).
+# One-time setup: tools/setup_pages.sh, DNS at IONOS (see README.md, "Deploy").
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; never cancel one that is in progress.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check emulator files
+        run: |
+          for f in apple2gs.js apple2gs.wasm retro.js retro.wasm \
+                   roms/apple2gs.zip roms/a2cffa2.zip roms/apple2e.zip roms/d2fdc.zip roms/a2diskiing.zip; do
+            test -s "emu/$f" || { echo "::error::emu/$f missing"; exit 1; }
+          done
+
+      - name: Assemble site
+        run: |
+          mkdir _site
+          rsync -a \
+            --exclude .git/ --exclude .github/ --exclude tools/ --exclude _site/ \
+            --exclude .DS_Store --exclude __pycache__/ \
+            --exclude .htaccess --exclude .gitignore --exclude README.md --exclude CLAUDE.md \
+            ./ _site/
+
+      - name: Sanity checks
+        run: |
+          for f in index.html 404.html about.html play.html data/apps.json sitemap.xml robots.txt; do
+            test -s "_site/$f" || { echo "::error::_site/$f missing"; exit 1; }
+          done
+          python3 -c "import json,sys; json.load(open('_site/data/apps.json'))"
+          # Every app in the catalog has its generated page (tools/build_pages.py was run before the commit)
+          python3 - <<'PY'
+          import json, os, sys
+          apps = json.load(open("_site/data/apps.json"))
+          apps = apps["apps"] if isinstance(apps, dict) else apps
+          missing = [a["id"] for a in apps if not os.path.exists(f"_site/apps/{a['id']}.html")]
+          if missing:
+              print("::error::apps/<id>.html missing, run tools/build_pages.py:", ", ".join(missing)); sys.exit(1)
+          PY
+          size=$(du -sm _site | cut -f1)
+          echo "Site size: ${size} MB"
+          [ "$size" -lt 1000 ] || { echo "::error::site over the 1 GB GitHub Pages limit"; exit 1; }
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Smoke test
+        # Warns only: fails until DNS and the HTTPS certificate are in place.
+        continue-on-error: true
+        env:
+          URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          sleep 20
+          curl -fsS -o /dev/null -w "index.html  %{http_code}\n" "${URL}"
+          curl -fsS -o /dev/null -w "apps.json   %{http_code}\n" "${URL}data/apps.json"
+          curl -fsSI "${URL}emu/apple2gs.wasm" | grep -i '^content-type: application/wasm'
