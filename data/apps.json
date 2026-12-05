@@ -1,0 +1,2561 @@
+{
+ "apps": [
+  {
+   "id": "karateka",
+   "title": "Karateka",
+   "year": 1984,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Broderbund",
+   "platform": "Apple II",
+   "description": "",
+   "legacy": "Karateka",
+   "highlight": true,
+   "shots": [
+    "media/apps/karateka/01.png"
+   ],
+   "download": {
+    "file": "downloads/karateka.zip",
+    "size": 39382
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "KARATEKA.dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "lode-runner",
+   "title": "Lode Runner",
+   "year": 1984,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Broderbund",
+   "platform": "Apple II",
+   "description": "<p>Lode Runner Compilation</p>",
+   "legacy": "Lode_Runner",
+   "highlight": true,
+   "shots": [
+    "media/apps/lode-runner/01.png",
+    "media/apps/lode-runner/02.png",
+    "media/apps/lode-runner/03.png"
+   ],
+   "download": {
+    "file": "downloads/lode-runner.zip",
+    "size": 221696
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Lode Runner Revisited.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "sales-demo",
+   "title": "Sales Demo",
+   "year": 1986,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Apple",
+   "platform": "Apple IIGS",
+   "description": "<p>Original Sales Demo</p>",
+   "legacy": "Sales_Demo",
+   "highlight": true,
+   "shots": [],
+   "download": {
+    "file": "downloads/sales-demo.zip",
+    "size": 851969
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "salesd1.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "salesd2.2mg",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "apocalyptic-cracking-squadron",
+   "title": "Apocalyptic Cracking Squadron",
+   "year": 1987,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple II",
+   "description": "<p>Disk utilities</p>",
+   "legacy": "Apocalyptic_Cracking_Squadron",
+   "highlight": false,
+   "shots": [
+    "media/apps/apocalyptic-cracking-squadron/01.png",
+    "media/apps/apocalyptic-cracking-squadron/02.png"
+   ],
+   "download": {
+    "file": "downloads/apocalyptic-cracking-squadron.zip",
+    "size": 157650
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Apocalyptic Cracking Squadron (A).dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     },
+     {
+      "entry": "Apocalyptic Cracking Squadron (B).dsk",
+      "drive": "flop2",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "chopperman",
+   "title": "ChopperMan",
+   "year": 1987,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "Second Sight Software",
+   "platform": "Apple II",
+   "description": "<p>Unfinished chopper game</p>",
+   "legacy": "ChopperMan",
+   "highlight": false,
+   "shots": [
+    "media/apps/chopperman/01.png"
+   ],
+   "download": {
+    "file": "downloads/chopperman.zip",
+    "size": 26890
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "B03D05A_Demo_Jeu_Chopperman_By_SSS.DSK",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "flobynoid",
+   "title": "Flobynoid",
+   "year": 1987,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple II",
+   "description": "<p>This was the first major development of the team on the Apple II : the game included 100 levels,\na level-editor (hence its tagline the \"buildable break-out\"!),\nand a end-game animation that no-one has ever seen!<br>\nThe game was fully programmed by entering each byte code directly onto the sectors using a disk editor (Moby Disk II):\nyears after, it is hard to imagine that it could even run but, at that time, we didn't know what an assembler was\n(nor the difference between object and source code).<br>\nUnder the Second Sight Software Label, the was presented at the French Apple Expo in 1987,\nand sent to major US publishing companies in the USA (Epyx, DataSoft, Electronics Art, ...).\nIt received very good feedback from those professionals, which impressed the teenagers we were.<br>\nUnfortunately, the Apple II was fading away and publishing new titles did not make much sense\nwhile the IIGS was just being launched : eventually, the game finished its life as a freeware for the pleasure of players all around the world!</p>",
+   "legacy": "Flobynoid",
+   "highlight": true,
+   "shots": [
+    "media/apps/flobynoid/01.png",
+    "media/apps/flobynoid/02.png",
+    "media/apps/flobynoid/03.png",
+    "media/apps/flobynoid/04.png"
+   ],
+   "download": {
+    "file": "downloads/flobynoid.zip",
+    "size": 59655
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "flobynoid (2002).dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "flobynoid-demo",
+   "title": "Flobynoid Demo",
+   "year": 1987,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple II",
+   "description": "<p>Salvaged by Deckard!</p>",
+   "legacy": "Flobynoid_Demo",
+   "highlight": true,
+   "shots": [
+    "media/apps/flobynoid-demo/01.png",
+    "media/apps/flobynoid-demo/02.png",
+    "media/apps/flobynoid-demo/03.png",
+    "media/apps/flobynoid-demo/04.png",
+    "media/apps/flobynoid-demo/05.png"
+   ],
+   "download": {
+    "file": "downloads/flobynoid-demo.zip",
+    "size": 21086
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Demo_Flobynoid_Dckd.dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "memory-comparer",
+   "title": "Memory Comparer",
+   "year": 1987,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple II",
+   "description": "<p>Memory Comparison Utility</p>",
+   "legacy": "Memory_Comparer",
+   "highlight": false,
+   "shots": [
+    "media/apps/memory-comparer/01.png"
+   ],
+   "download": {
+    "file": "downloads/memory-comparer.zip",
+    "size": 29494
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "B03D10B_Memory_Comparer_Gogs.DSK",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "music-disk",
+   "title": "Music Disk",
+   "year": 1987,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple II",
+   "description": "<p>Music disk</p>",
+   "legacy": "Music_Disk",
+   "highlight": true,
+   "shots": [
+    "media/apps/music-disk/01.png",
+    "media/apps/music-disk/02.png"
+   ],
+   "download": {
+    "file": "downloads/music-disk.zip",
+    "size": 48526
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "ACSMUSIC.DSK",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "protector-3-0",
+   "title": "Protector 3.0",
+   "year": 1987,
+   "genre": "Tool",
+   "collection": "other",
+   "label": "Sensible Software",
+   "platform": "Apple II",
+   "description": "",
+   "legacy": "Protector_3.0",
+   "highlight": false,
+   "shots": [
+    "media/apps/protector-3-0/01.png",
+    "media/apps/protector-3-0/02.png",
+    "media/apps/protector-3-0/03.png"
+   ],
+   "download": {
+    "file": "downloads/protector-3-0.zip",
+    "size": 23390
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Dy00003f_Protector_3_0_ACS_Patched_Deckard.dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "utilitaires-acs",
+   "title": "Utilitaires ACS",
+   "year": 1987,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple II",
+   "description": "",
+   "legacy": "Utilitaires_ACS",
+   "highlight": false,
+   "shots": [
+    "media/apps/utilitaires-acs/01.png",
+    "media/apps/utilitaires-acs/02.png"
+   ],
+   "download": {
+    "file": "downloads/utilitaires-acs.zip",
+    "size": 118457
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Utilitaires_ACS_f1.dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     },
+     {
+      "entry": "Utilitaires_ACS_f2.dsk",
+      "drive": "flop2",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "acs-apple-ii-demo",
+   "title": "ACS Apple ][ Demo",
+   "year": 1988,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple II",
+   "description": "<p>First ACS Demo on Apple 2 (and the last!)</p>",
+   "legacy": "ACS_Apple_][_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/acs-apple-ii-demo/01.png",
+    "media/apps/acs-apple-ii-demo/02.png",
+    "media/apps/acs-apple-ii-demo/03.png"
+   ],
+   "download": {
+    "file": "downloads/acs-apple-ii-demo.zip",
+    "size": 11326
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "ACS Animations.dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "acs-demo-disk-1",
+   "title": "ACS Demo Disk 1",
+   "year": 1988,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>First Demos on 2GS</p>",
+   "legacy": "ACS_Demo_Disk_1",
+   "highlight": false,
+   "shots": [
+    "media/apps/acs-demo-disk-1/01.png",
+    "media/apps/acs-demo-disk-1/02.png",
+    "media/apps/acs-demo-disk-1/03.png",
+    "media/apps/acs-demo-disk-1/04.png",
+    "media/apps/acs-demo-disk-1/05.png",
+    "media/apps/acs-demo-disk-1/06.png",
+    "media/apps/acs-demo-disk-1/07.png"
+   ],
+   "download": {
+    "file": "downloads/acs-demo-disk-1.zip",
+    "size": 318712
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ACS_DEMO1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "dpme-8",
+   "title": "DPME 8",
+   "year": 1988,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS/GDF",
+   "platform": "Apple II",
+   "description": "<p>First Intro demo</p>",
+   "legacy": "DPME_8",
+   "highlight": false,
+   "shots": [
+    "media/apps/dpme-8/01.png",
+    "media/apps/dpme-8/02.png"
+   ],
+   "download": {
+    "file": "downloads/dpme-8.zip",
+    "size": 122476
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "DME8A.DSK",
+      "drive": "flop1",
+      "zipIndex": 0
+     },
+     {
+      "entry": "DME8B.DSK",
+      "drive": "flop2",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "dpme-9",
+   "title": "DPME 9",
+   "year": 1988,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS/GDF",
+   "platform": "Apple II",
+   "description": "",
+   "legacy": "DPME_9",
+   "highlight": false,
+   "shots": [
+    "media/apps/dpme-9/01.png",
+    "media/apps/dpme-9/02.png",
+    "media/apps/dpme-9/03.png"
+   ],
+   "download": {
+    "file": "downloads/dpme-9.zip",
+    "size": 97451
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Déplombage Mode D'Emploi 9 (A).dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     },
+     {
+      "entry": "Déplombage Mode D'Emploi 9 (B).dsk",
+      "drive": "flop2",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "speedy-smith",
+   "title": "Speedy Smith",
+   "year": 1988,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "EL MATHOS",
+   "platform": "Apple IIGS",
+   "description": "<p>The ancestor of Photonix</p>",
+   "legacy": "Speedy_Smith",
+   "highlight": true,
+   "shots": [
+    "media/apps/speedy-smith/01.png"
+   ],
+   "download": {
+    "file": "downloads/speedy-smith.zip",
+    "size": 13274
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Speedy Smith.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "test-drive",
+   "title": "Test Drive",
+   "year": 1988,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Activision",
+   "platform": "Apple II",
+   "description": "",
+   "legacy": "Test_Drive",
+   "highlight": true,
+   "shots": [
+    "media/apps/test-drive/01.png",
+    "media/apps/test-drive/02.png",
+    "media/apps/test-drive/03.png",
+    "media/apps/test-drive/04.png"
+   ],
+   "download": {
+    "file": "downloads/test-drive.zip",
+    "size": 140712
+   },
+   "emulator": {
+    "machine": "apple2e",
+    "disks": [
+     {
+      "entry": "Test Drive (A).dsk",
+      "drive": "flop1",
+      "zipIndex": 0
+     },
+     {
+      "entry": "Test Drive (B).dsk",
+      "drive": "flop2",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "acs-demo-disk-2",
+   "title": "ACS Demo Disk 2",
+   "year": 1989,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>Other early IIGS demos</p>",
+   "legacy": "ACS_Demo_Disk_2",
+   "highlight": false,
+   "shots": [
+    "media/apps/acs-demo-disk-2/01.png",
+    "media/apps/acs-demo-disk-2/02.png",
+    "media/apps/acs-demo-disk-2/03.png",
+    "media/apps/acs-demo-disk-2/04.png",
+    "media/apps/acs-demo-disk-2/05.png",
+    "media/apps/acs-demo-disk-2/06.png"
+   ],
+   "download": {
+    "file": "downloads/acs-demo-disk-2.zip",
+    "size": 332993
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ACS_DEMO2.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "arkanoid",
+   "title": "Arkanoid",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Taito",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Arkanoid",
+   "highlight": true,
+   "shots": [
+    "media/apps/arkanoid/01.png",
+    "media/apps/arkanoid/02.png"
+   ],
+   "download": {
+    "file": "downloads/arkanoid.zip",
+    "size": 322994
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Arkanoid/Arkanoid.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "batte-chess-optimized",
+   "title": "Batte Chess (Optimized)",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Interplay",
+   "platform": "Apple IIGS",
+   "description": "<p>Spy Network version : without disk access during the game!</p>",
+   "legacy": "Batte_Chess_(Optimized)",
+   "highlight": true,
+   "shots": [
+    "media/apps/batte-chess-optimized/01.png"
+   ],
+   "download": {
+    "file": "downloads/batte-chess-optimized.zip",
+    "size": 530582
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "BATTLE CHESS.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "beamdemo",
+   "title": "BeamDemo",
+   "year": 1989,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "ACS/GSA",
+   "platform": "Apple IIGS",
+   "description": "<p>A light XMas demo</p>",
+   "legacy": "BeamDemo",
+   "highlight": false,
+   "shots": [
+    "media/apps/beamdemo/01.png",
+    "media/apps/beamdemo/02.png",
+    "media/apps/beamdemo/03.png"
+   ],
+   "download": {
+    "file": "downloads/beamdemo.zip",
+    "size": 234743
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "BeamDemo.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-of-ii-volume-1",
+   "title": "Best of ][ Volume 1",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>Collection of Apple 2 Classic Games</p>",
+   "legacy": "Best_of_][_Volume_1",
+   "highlight": false,
+   "shots": [
+    "media/apps/best-of-ii-volume-1/01.png",
+    "media/apps/best-of-ii-volume-1/02.png"
+   ],
+   "download": {
+    "file": "downloads/best-of-ii-volume-1.zip",
+    "size": 368771
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Bestof2vol1.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "best-of-ii-volume-2",
+   "title": "Best of ][ Volume 2",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>Collection of Apple 2 Classic Games</p>",
+   "legacy": "Best_of_][_Volume_2",
+   "highlight": false,
+   "shots": [
+    "media/apps/best-of-ii-volume-2/01.png",
+    "media/apps/best-of-ii-volume-2/02.png",
+    "media/apps/best-of-ii-volume-2/03.png"
+   ],
+   "download": {
+    "file": "downloads/best-of-ii-volume-2.zip",
+    "size": 271675
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Best of Apple II Vol 2 (2002).2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "dungeon-master",
+   "title": "Dungeon Master",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "other",
+   "label": "FTL",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Dungeon_Master",
+   "highlight": true,
+   "shots": [
+    "media/apps/dungeon-master/01.png",
+    "media/apps/dungeon-master/02.png"
+   ],
+   "download": {
+    "file": "downloads/dungeon-master.zip",
+    "size": 552657
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "DUNGEONM.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "dmsavedisk.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "fontrix-2gs",
+   "title": "Fontrix 2GS",
+   "year": 1989,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>A font utility based on the famous Apple II program</p>",
+   "legacy": "Fontrix_2GS",
+   "highlight": false,
+   "shots": [
+    "media/apps/fontrix-2gs/01.png",
+    "media/apps/fontrix-2gs/02.png",
+    "media/apps/fontrix-2gs/03.png"
+   ],
+   "download": {
+    "file": "downloads/fontrix-2gs.zip",
+    "size": 277536
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Fontrix 2.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "lode-runner-gs",
+   "title": "Lode Runner GS",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>Another demo based on an famous Apple II game</p>",
+   "legacy": "Lode_Runner_GS",
+   "highlight": false,
+   "shots": [
+    "media/apps/lode-runner-gs/01.png",
+    "media/apps/lode-runner-gs/02.png"
+   ],
+   "download": {
+    "file": "downloads/lode-runner-gs.zip",
+    "size": 67796
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "LODE_RUNNER.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "mini-prix",
+   "title": "Mini Prix",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "PAD",
+   "platform": "Apple IIGS",
+   "description": "<p>A very realistic racing game simulation that did not want to compromise the fluidity of the control for the graphic immersion of the player !\nThe game could easily win the-smallest-rendering-screen-ever-being-used-in-a-racing-game award, but nevertheless, the game was fun to play: easy to learn, hard to master!</p>",
+   "legacy": "Mini_Prix",
+   "highlight": true,
+   "shots": [
+    "media/apps/mini-prix/01.png",
+    "media/apps/mini-prix/02.png",
+    "media/apps/mini-prix/03.png"
+   ],
+   "download": {
+    "file": "downloads/mini-prix.zip",
+    "size": 158505
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "MINIPRIX.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "mortville-manor-gs",
+   "title": "Mortville Manor GS",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple IIGS",
+   "description": "<p>Tentative port of an AtariST Game ( IIGS version )</p>",
+   "legacy": "Mortville_Manor_GS",
+   "highlight": false,
+   "shots": [
+    "media/apps/mortville-manor-gs/01.png"
+   ],
+   "download": {
+    "file": "downloads/mortville-manor-gs.zip",
+    "size": 563997
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Manoir.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "music-disk-gs",
+   "title": "Music Disk GS",
+   "year": 1989,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>GS Ripped Music</p>",
+   "legacy": "Music_Disk_GS",
+   "highlight": false,
+   "shots": [
+    "media/apps/music-disk-gs/01.png"
+   ],
+   "download": {
+    "file": "downloads/music-disk-gs.zip",
+    "size": 288034
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "MUSIC_DISK.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "nucleus",
+   "title": "Nucleus",
+   "year": 1989,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p><b>The demo that has made FTA the famous beyond their Dijon &amp; Aix-Les-Bains hideouts !</b></p>\n<p>\nIt has evolved from a simple parametric-based animation (thanks to Arkanoid for the sprites!) to a full 3D-powered demo with modern graphics and fancy musics.\nEven though there was a bug in the 3D calculation (the shapes should never have collapsed onto themselves), people loved the demo.\n</p>\n<p>\nIn less than 2 weeks, the first version spread quickly from Dijon to <a href=\"http://groups.google.fr/group/comp.sys.apple/browse_thread/thread/79404fd00b1c66c2/33488ef31805980e?hl=fr&amp;lnk=gst&amp;q=nucleus++#33488ef31805980e\" target=\"_blank\" rel=\"noopener\">Cupertino</a>,\nwhere the Green Software Engineering team reviewed it. Unfortunately, due to a glitch in a low level drive command, it was incompatible with the upcoming ROM03 Motherboard which Apple was about to release.\nThrough their Switzerland office, Apple sent us a prototype of the ROM03 motherboard to make it work in time for the upcoming AppleFest in San Francisco,\nwhere then VP Jean-Louis Gass&eacute;e used it during his talk.\n</p>\n<p><i>The rest is history ;)</i> </p>\n<p>\nEventually, Nucleus was later customized to serve as an advertisment for the SPIT company (unfortunately, no copy could be retrieved)\n</p>",
+   "legacy": "Nucleus",
+   "highlight": true,
+   "shots": [
+    "media/apps/nucleus/01.png",
+    "media/apps/nucleus/02.png",
+    "media/apps/nucleus/03.png",
+    "media/apps/nucleus/04.png",
+    "media/apps/nucleus/05.png",
+    "media/apps/nucleus/06.png",
+    "media/apps/nucleus/07.png",
+    "media/apps/nucleus/08.png"
+   ],
+   "download": {
+    "file": "downloads/nucleus.zip",
+    "size": 99393
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "NUCLEUS.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "nucleus-original",
+   "title": "Nucleus (original)",
+   "year": 1989,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>The original version ROM01 (not working on ROM03)</p>",
+   "legacy": "Nucleus_(original)",
+   "highlight": false,
+   "shots": [
+    "media/apps/nucleus-original/01.png",
+    "media/apps/nucleus-original/02.png",
+    "media/apps/nucleus-original/03.png",
+    "media/apps/nucleus-original/04.png"
+   ],
+   "download": {
+    "file": "downloads/nucleus-original.zip",
+    "size": 207904
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Nucleus (19xx)(-)[b].2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "photonix",
+   "title": "Photonix",
+   "year": 1989,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>\nOne of the successes of the first version of Nucleus was its very fast loading routines (even though most of the users\nonly know the ROM03 version which does not include them!)\nThose fast routines came originally from SpeedySmith, a very fast disk copier but with limited features and raw (not to say crude) interface.\n</p>\n<p>\nAfter having written Nucleus during the summer, the FTA team gathered again the next month (just before going back to college) to create a new program that would be a mix between\nSpeedysmith (for the copying features) and Nucleus (for the fancy graphics) : this is how Photonix started!\n</p>\n<p>\nThanks to the speed of the copy, its large set of features (it was often used by Mac users to quickly format disks for example), and its appealing interface, it became\na very successful shareware program, and we were very pleased to receive (snail) mails from people around the world from persons liking our work and asking us to \"keep up the good work\" :\n: it was then that we learnt how popular that expression was!<br>\nA commercial version of Photonix was later developed (Photonix II) and sold by Toolbox, before finishing its life as an abandonware.\n</p>\n<p>\n15 years later, Photonix was recently brought to life as a prior-artifact in an anti-virus\n<a href=\"http://www.fr.com/files/uploads/publications/DSU-Medical-Corp-v-JMS-Co-Ltd/Symantec_Corp_v_Computer_Assocs_Intl_Inc_Fed_Cir_2007-1201.pdf\" target=\"_blank\" rel=\"noopener\">patent infrigment lawsuit</a>\n: good programs never die!\n</p>",
+   "legacy": "Photonix",
+   "highlight": false,
+   "shots": [
+    "media/apps/photonix/01.png",
+    "media/apps/photonix/02.png"
+   ],
+   "download": {
+    "file": "downloads/photonix.zip",
+    "size": 122792
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Photonix.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "space-harrier",
+   "title": "Space Harrier",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>At a time where there was no video console at home, arcade gaming was the only way to get a fully immersive experience, and Space Harrier was one of our favourite games. <br>\nThis project emerged after having seen the Atari ST version that was really appealing, and we wanted to build something similar to bring that hi-speed spirit onto the IIGS.\nActually, the project started with Atari ST development in order to extract (not to say rip) all the sprites from the computer memory while the game was running,\nand then to transfer the files back to the IIGS. Exchanging information between computers seems so easy today, but at that time, it has required to build a custom\nNULL Modem cable, and find communication software on both machines that would implement the ZModem protocol in a similar way: needless to say that the whole process took several weeks!<br>\nWith those nice looking assets available, it encouraged us to develop some great graphic routines that would nicely use them.<br>\nThe result is one of our favorite productions, and even now, the version easily matches the official Sega version on iPhone (ok, their version is based on the Megadrive port)</p>",
+   "legacy": "Space_Harrier",
+   "highlight": true,
+   "shots": [
+    "media/apps/space-harrier/01.png",
+    "media/apps/space-harrier/02.png",
+    "media/apps/space-harrier/03.png",
+    "media/apps/space-harrier/04.png"
+   ],
+   "download": {
+    "file": "downloads/space-harrier.zip",
+    "size": 123868
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SPACE_HARRIER.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "spectral-goodies",
+   "title": "Spectral Goodies",
+   "year": 1989,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>Set of Apple ][GS Utilities</p>",
+   "legacy": "Spectral_Goodies",
+   "highlight": false,
+   "shots": [
+    "media/apps/spectral-goodies/01.png"
+   ],
+   "download": {
+    "file": "downloads/spectral-goodies.zip",
+    "size": 425722
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Spectral.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "spk-game",
+   "title": "SPK Game",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "ACS",
+   "platform": "Apple IIGS",
+   "description": "<p>The first and only SPK Game!</p>",
+   "legacy": "SPK_Game",
+   "highlight": false,
+   "shots": [
+    "media/apps/spk-game/01.png",
+    "media/apps/spk-game/02.png",
+    "media/apps/spk-game/03.png"
+   ],
+   "download": {
+    "file": "downloads/spk-game.zip",
+    "size": 608551
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SPK Game.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "star-wizard",
+   "title": "Star Wizard",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "EL MATHOS",
+   "platform": "Apple IIGS",
+   "description": "<p>With friends from Savoie, Pierre and Dany developed this state-of-the art 3D real time game (released, under the Sergent Claude label).\nThis game was highly appreciated by the Second Sight Software members, and it was then decided to create a new team that\nwould be composed of naturally complementary members in design, art, music, metal- and math- powered development: FTA was born.</p>",
+   "legacy": "Star_Wizard",
+   "highlight": false,
+   "shots": [
+    "media/apps/star-wizard/01.png",
+    "media/apps/star-wizard/02.png",
+    "media/apps/star-wizard/03.png",
+    "media/apps/star-wizard/04.png",
+    "media/apps/star-wizard/05.png"
+   ],
+   "download": {
+    "file": "downloads/star-wizard.zip",
+    "size": 141610
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "StarWizard (2002).2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "blue-helmet",
+   "title": "Blue Helmet",
+   "year": 1990,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>FTA Members have always been fan of racing games: during the development of Photonix, only watching F1 GP Race could distract the team!<br>\nEven though Blue Helmet was far from being finished, it provided some pretty cool racing experience at the decent frame rate.</p>",
+   "legacy": "Blue_Helmet",
+   "highlight": true,
+   "shots": [
+    "media/apps/blue-helmet/01.png",
+    "media/apps/blue-helmet/02.png"
+   ],
+   "download": {
+    "file": "downloads/blue-helmet.zip",
+    "size": 191109
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "BLUE_HELMET.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "bulla-demo",
+   "title": "Bulla Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Lots of demo !</p>",
+   "legacy": "Bulla_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/bulla-demo/01.png",
+    "media/apps/bulla-demo/02.png",
+    "media/apps/bulla-demo/03.png",
+    "media/apps/bulla-demo/04.png",
+    "media/apps/bulla-demo/05.png",
+    "media/apps/bulla-demo/06.png"
+   ],
+   "download": {
+    "file": "downloads/bulla-demo.zip",
+    "size": 221573
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "bulla.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "california-demo",
+   "title": "California Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "MRZ",
+   "platform": "Apple IIGS",
+   "description": "<p>Let's play the Beach Boys!</p>",
+   "legacy": "California_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/california-demo/01.jpg",
+    "media/apps/california-demo/02.png",
+    "media/apps/california-demo/03.jpg",
+    "media/apps/california-demo/04.png"
+   ],
+   "download": {
+    "file": "downloads/california-demo.zip",
+    "size": 588662
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "CaliforniaDemo.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "eggs": [
+    {
+     "keys": "[SHIFT] during main scrolling",
+     "effect": "Display a ghost in the licence plate"
+    },
+    {
+     "keys": "P during the Beach Boys Music",
+     "effect": "Slideshow"
+    },
+    {
+     "keys": "[Shift][Apple][Option][Control]",
+     "effect": "Alternate demo (for french reader only!)"
+    }
+   ]
+  },
+  {
+   "id": "ecc-demo",
+   "title": "ECC Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "ECC",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "ECC_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/ecc-demo/01.png",
+    "media/apps/ecc-demo/02.png",
+    "media/apps/ecc-demo/03.png"
+   ],
+   "download": {
+    "file": "downloads/ecc-demo.zip",
+    "size": 346578
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ECCDemo.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "modulae",
+   "title": "Modulae",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Quite often,a demo starts from a set of small and independent routines developed without any idea on where they could be used. But at a certain point, and that's the magic\nof software development, everything naturally fits together : alchemy in action!</p>\n<p> This is how Moduale was created by reuniting all those routines into a nice package : its 3D content was outstanding at that time, and\nit was the most polished program we ever produced.</p>",
+   "legacy": "Modulae",
+   "highlight": true,
+   "shots": [
+    "media/apps/modulae/01.png",
+    "media/apps/modulae/02.png",
+    "media/apps/modulae/03.png",
+    "media/apps/modulae/04.png",
+    "media/apps/modulae/05.png",
+    "media/apps/modulae/06.png",
+    "media/apps/modulae/07.png",
+    "media/apps/modulae/08.png",
+    "media/apps/modulae/09.png",
+    "media/apps/modulae/10.png",
+    "media/apps/modulae/11.png"
+   ],
+   "download": {
+    "file": "downloads/modulae.zip",
+    "size": 345904
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "MODULAE.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "source": {
+    "file": "downloads/modulae-source.zip",
+    "size": 317663
+   },
+   "eggs": [
+    {
+     "keys": "Nothing to do !",
+     "effect": "Just wait for third re-start of the intro scrolling for alternate text..."
+    }
+   ]
+  },
+  {
+   "id": "nodrugs",
+   "title": "NoDrugs",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Weaky",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "NoDrugs",
+   "highlight": false,
+   "shots": [
+    "media/apps/nodrugs/01.png"
+   ],
+   "download": {
+    "file": "downloads/nodrugs.zip",
+    "size": 232919
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "NoDrugs.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "photonix-ii",
+   "title": "Photonix II",
+   "year": 1990,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Commercial version of Photonix</p>",
+   "legacy": "Photonix_II",
+   "highlight": true,
+   "shots": [
+    "media/apps/photonix-ii/01.png",
+    "media/apps/photonix-ii/02.png"
+   ],
+   "download": {
+    "file": "downloads/photonix-ii.zip",
+    "size": 225083
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "PHOTONIX.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "source": {
+    "file": "downloads/photonix-ii-source.zip",
+    "size": 313187
+   }
+  },
+  {
+   "id": "pickn-pile",
+   "title": "Pick'n Pile",
+   "year": 1990,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Ubisoft/Atreid Concept",
+   "platform": "Apple IIGS",
+   "description": "<p>First game from Atreid Concept/Kalisto</p>",
+   "legacy": "Pick'n_Pile",
+   "highlight": true,
+   "shots": [
+    "media/apps/pickn-pile/01.png",
+    "media/apps/pickn-pile/02.png"
+   ],
+   "download": {
+    "file": "downloads/pickn-pile.zip",
+    "size": 637115
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "PICKNPILE.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "poms-animations",
+   "title": "Poms Animations",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple IIGS",
+   "description": "<p>To bring some coolness to their companion disks, editors of the French Toolbox and Pom's magazines contacted\nus to add some fancy animations at the disk boot up. Thanks to tons of unused routines and musics, we've been able to create\nmany demos on a monthly basis : that was a demanding tasks for students, and a forging experience to deliver quality product on time!</p>",
+   "legacy": "Poms_Animations",
+   "highlight": false,
+   "shots": [
+    "media/apps/poms-animations/01.png",
+    "media/apps/poms-animations/02.png",
+    "media/apps/poms-animations/03.png",
+    "media/apps/poms-animations/04.png",
+    "media/apps/poms-animations/05.png",
+    "media/apps/poms-animations/06.png"
+   ],
+   "download": {
+    "file": "downloads/poms-animations.zip",
+    "size": 500378
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "POMS_TOOLBOX.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "rastan",
+   "title": "Rastan",
+   "year": 1990,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Taito",
+   "platform": "Apple IIGS",
+   "description": "<p>Nice Intro demo!</p>",
+   "legacy": "Rastan",
+   "highlight": true,
+   "shots": [
+    "media/apps/rastan/01.png",
+    "media/apps/rastan/02.png",
+    "media/apps/rastan/03.png"
+   ],
+   "download": {
+    "file": "downloads/rastan.zip",
+    "size": 1102742
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Rastan with Intro Disk 1.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "Rastan with Intro Disk 2.2mg",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "rgb-demo",
+   "title": "RGB Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Teaser",
+   "platform": "Apple IIGS",
+   "description": "<p>Boots GS/OS from the hard disk: open the <b>RGB.DEMO</b> disk in the Finder and run <b>BOINK</b>.</p>",
+   "legacy": "RGB_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/rgb-demo/01.png"
+   ],
+   "download": {
+    "file": "downloads/rgb-demo.zip",
+    "size": 84864
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SYSTEM6.2MG",
+      "drive": "hard1",
+      "zipIndex": 0,
+      "from": "gs-os"
+     },
+     {
+      "entry": "RGBDemo.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "hardDisk": true
+  },
+  {
+   "id": "soundeditor",
+   "title": "SoundEditor",
+   "year": 1990,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple IIGS",
+   "description": "<p>Small tool to create/edit sound samples</p>",
+   "legacy": "SoundEditor",
+   "highlight": false,
+   "shots": [
+    "media/apps/soundeditor/01.png"
+   ],
+   "download": {
+    "file": "downloads/soundeditor.zip",
+    "size": 27541
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SOUNDEDIT.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "summer-1990-demo",
+   "title": "Summer 1990 Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Bullwinkle Moose",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Summer_1990_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/summer-1990-demo/01.png",
+    "media/apps/summer-1990-demo/02.png"
+   ],
+   "download": {
+    "file": "downloads/summer-1990-demo.zip",
+    "size": 258715
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "BWSummer90.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "tool219",
+   "title": "Tool219",
+   "year": 1990,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>YES : A \"tool\" by the FTA !!!</p>",
+   "legacy": "Tool219",
+   "highlight": false,
+   "shots": [
+    "media/apps/tool219/01.png"
+   ],
+   "download": {
+    "file": "downloads/tool219.zip",
+    "size": 775761
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Tool219.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "xmas-demo",
+   "title": "XMAS Demo",
+   "year": 1990,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA/MRZ",
+   "platform": "Apple IIGS",
+   "description": "<p>After the success of our early programs, we kept on experimenting new techniques to go beyond what we had already done : new options were made possible by having a finer\ncontrol over the Apple IIGS hardware (pedal to the metal!), but on the other hand, it meant reprogramming almost every aspect of the computer. In retrospect, a lot of hard work was spent on invisible stuff, but\naltogether, it is that continuous effort on every front that gives such a polished result. They were told it was impossible, so they did it.\n</p>\n<p>This is how the XMas demo was built, even though the technical exploits slightly outgrow the demo content : it was the first demo with music-enabled loading routines,\noverscan scrolls, and more important entirely coded in Geneva!</p>",
+   "legacy": "XMAS_Demo",
+   "highlight": true,
+   "shots": [
+    "media/apps/xmas-demo/01.png",
+    "media/apps/xmas-demo/02.png",
+    "media/apps/xmas-demo/03.png",
+    "media/apps/xmas-demo/04.png",
+    "media/apps/xmas-demo/05.png",
+    "media/apps/xmas-demo/06.png",
+    "media/apps/xmas-demo/07.png",
+    "media/apps/xmas-demo/08.png"
+   ],
+   "download": {
+    "file": "downloads/xmas-demo.zip",
+    "size": 645773
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "XMASDEMO.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "eggs": [
+    {
+     "keys": "KILLKILL [RETURN]",
+     "effect": "F.U.C.K. answer to Joe Hack..."
+    },
+    {
+     "keys": "FAG [RETURN ]",
+     "effect": "..."
+    },
+    {
+     "keys": "[OA] while selecting \"credits\"",
+     "effect": "Alternate version"
+    },
+    {
+     "keys": "SAPIN [RETURN]",
+     "effect": "Add the christmas tree to the XMas demo !"
+    }
+   ]
+  },
+  {
+   "id": "boucin-ferno",
+   "title": "Boucin Ferno",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Marble madness look alike</p>",
+   "legacy": "Boucin_Ferno",
+   "highlight": true,
+   "shots": [
+    "media/apps/boucin-ferno/01.png",
+    "media/apps/boucin-ferno/02.png",
+    "media/apps/boucin-ferno/03.png",
+    "media/apps/boucin-ferno/04.png",
+    "media/apps/boucin-ferno/05.png",
+    "media/apps/boucin-ferno/06.png",
+    "media/apps/boucin-ferno/07.png"
+   ],
+   "download": {
+    "file": "downloads/boucin-ferno.zip",
+    "size": 343073
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "BOUNCIN_FERNO.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "delta-demo",
+   "title": "DELTA Demo",
+   "year": 1991,
+   "genre": "Demo",
+   "collection": "fta",
+   "label": "FTA/MRZ",
+   "platform": "Apple IIGS",
+   "description": "<p>The final demo from the FTA</p>\n<p>Even if it looks like a simple demo (as there's just one part), the Delta Demo contained some highly tuned code.<br>\n* First, for the first time on the IIGS, a MOD based music (thanks Moby!) that would go beyond the 64KB limit of the Ensoniq.\nThose routines were later exposed in the NoiseTracker suite<br>\n*Second, a multi-threading simulator (!) : all the display was performed during the VBL interrupt, while the main processor\nwas creating the code to display the next object. Once the code was ready, then it was being used by the VBL interrupt, while the main processor works off the next object.\nQuite fancy at that time, and this is what has allowed us to create 3D wireframe based real-time (or so) animation at 50hz per second on a 2.8Mhz processor!\n</p>\n<p>After having delivered so many products in 2 years, it was time for the team to move onto something else, but this version was a nice goodbye gift.\n<p>For the record, it was called the Delta demo to honour an Amiga Demo Maker who used to create everything himself : code, art & music!",
+   "legacy": "DELTA_Demo",
+   "highlight": true,
+   "shots": [
+    "media/apps/delta-demo/01.png",
+    "media/apps/delta-demo/02.png",
+    "media/apps/delta-demo/03.png",
+    "media/apps/delta-demo/04.png",
+    "media/apps/delta-demo/05.png",
+    "media/apps/delta-demo/06.png",
+    "media/apps/delta-demo/07.png"
+   ],
+   "download": {
+    "file": "downloads/delta-demo.zip",
+    "size": 253050
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "DELTA.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "fun-columns",
+   "title": "Fun Columns",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>CDA/P8/P16 App</p>",
+   "legacy": "Fun_Columns",
+   "highlight": false,
+   "shots": [
+    "media/apps/fun-columns/01.png",
+    "media/apps/fun-columns/02.png",
+    "media/apps/fun-columns/03.png"
+   ],
+   "download": {
+    "file": "downloads/fun-columns.zip",
+    "size": 277089
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "columns.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "gs-os",
+   "title": "GS/OS",
+   "year": 1991,
+   "genre": "Tool",
+   "collection": "other",
+   "label": "Apple",
+   "platform": "Apple IIGS",
+   "description": "<p>GS/OS System Disk</p>",
+   "legacy": "GS/OS",
+   "highlight": true,
+   "shots": [
+    "media/apps/gs-os/01.png"
+   ],
+   "download": {
+    "file": "downloads/gs-os.zip",
+    "size": 439576
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SYSTEM6.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "oil-landers",
+   "title": "Oil Landers",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Stellar 7 like game!</p>",
+   "legacy": "Oil_Landers",
+   "highlight": false,
+   "shots": [
+    "media/apps/oil-landers/01.png",
+    "media/apps/oil-landers/02.png",
+    "media/apps/oil-landers/03.png",
+    "media/apps/oil-landers/04.png",
+    "media/apps/oil-landers/05.png"
+   ],
+   "download": {
+    "file": "downloads/oil-landers.zip",
+    "size": 245791
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Oil Landers.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "space-shark",
+   "title": "Space Shark",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Miami Production",
+   "platform": "Apple IIGS",
+   "description": "<p>press C for Space Cucumber</p>",
+   "legacy": "Space_Shark",
+   "highlight": true,
+   "shots": [
+    "media/apps/space-shark/01.png"
+   ],
+   "download": {
+    "file": "downloads/space-shark.zip",
+    "size": 236883
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "shark.2mg",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "task-force",
+   "title": "Task Force",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Britannica Software",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Task_Force",
+   "highlight": true,
+   "shots": [
+    "media/apps/task-force/01.png"
+   ],
+   "download": {
+    "file": "downloads/task-force.zip",
+    "size": 1072321
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "TFORCE1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "TFORCE2.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "zip-nda",
+   "title": "Zip NDA",
+   "year": 1991,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>Tool for the IIGS hardware acceleraor</p>",
+   "legacy": "Zip_NDA",
+   "highlight": false,
+   "shots": [
+    "media/apps/zip-nda/01.png",
+    "media/apps/zip-nda/02.png"
+   ],
+   "download": {
+    "file": "downloads/zip-nda.zip",
+    "size": 8518
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ZIPFTA.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "blue-sky",
+   "title": "Blue Sky",
+   "year": 1992,
+   "genre": "Demo",
+   "collection": "pc",
+   "label": "DELTA",
+   "platform": "PC (MS-DOS)",
+   "description": "<p>“Doomlike volumetric mapping!” Run it with <code>/t bozonew.blk</code> for the alternate texture, or <code>/m</code> without sound.</p>",
+   "legacy": "bluesky",
+   "highlight": false,
+   "shots": [
+    "media/apps/blue-sky/01.png",
+    "media/apps/blue-sky/02.png",
+    "media/apps/blue-sky/03.png",
+    "media/apps/blue-sky/04.png"
+   ],
+   "download": {
+    "file": "downloads/blue-sky.zip",
+    "size": 421855
+   },
+   "emulator": {
+    "machine": "dos",
+    "commands": [
+     "BLUESKY"
+    ]
+   }
+  },
+  {
+   "id": "cogito",
+   "title": "Cogito",
+   "year": 1992,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Atreid Concept",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Cogito",
+   "highlight": true,
+   "shots": [
+    "media/apps/cogito/01.png",
+    "media/apps/cogito/02.png"
+   ],
+   "download": {
+    "file": "downloads/cogito.zip",
+    "size": 663972
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "COGITO220.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "delta-pc",
+   "title": "DELTA PC disk",
+   "year": 1992,
+   "genre": "Demo",
+   "collection": "pc",
+   "label": "DELTA",
+   "platform": "PC (MS-DOS)",
+   "description": "<p>The DELTA PC disk: a menu launching Blue Sky, X3D and the group’s smaller PC effects and intros.</p>",
+   "legacy": "deltapc",
+   "highlight": false,
+   "shots": [
+    "media/apps/delta-pc/01.png"
+   ],
+   "download": {
+    "file": "downloads/delta-pc.zip",
+    "size": 1142219
+   },
+   "emulator": {
+    "machine": "dos",
+    "commands": [
+     "cd deltapc",
+     "MENU.EXE"
+    ]
+   }
+  },
+  {
+   "id": "noise-tracker",
+   "title": "Noise Tracker",
+   "year": 1992,
+   "genre": "Tool",
+   "collection": "fta",
+   "label": "FTA",
+   "platform": "Apple IIGS",
+   "description": "<p>\nThe music from the Delta demo was composed on an Amiga, as there was no similar tool available of the IIGS. Even the undisputed music composer, Soundsmith, was limited\nto the 64Kb of the Ensoniq (even though we co-designed the 128KB extension while visiting Huibert in Madrid).<br>\nThis is why Noisetracker was started and lead the path to a new generation of Music software on the IIGS.</p>\n<p>\nAs a tribute to our demo background, a nice demo with simulated z-buffer was added to add some polish to the program.\n</p>",
+   "legacy": "Noise_Tracker",
+   "highlight": false,
+   "shots": [
+    "media/apps/noise-tracker/01.png",
+    "media/apps/noise-tracker/02.png",
+    "media/apps/noise-tracker/03.png",
+    "media/apps/noise-tracker/04.png"
+   ],
+   "download": {
+    "file": "downloads/noise-tracker.zip",
+    "size": 243344
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "NOISETRACKER.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "source": {
+    "file": "downloads/noise-tracker-source.zip",
+    "size": 296822
+   },
+   "eggs": [
+    {
+     "keys": "[SHIFT] + \"Desk Menu\"",
+     "effect": "Activate the Underworld"
+    },
+    {
+     "keys": "Show all the magik words",
+     "effect": "Display the list of easter eggs in the \"underworld\""
+    },
+    {
+     "keys": "[OA] + \"Desk Menu\"",
+     "effect": "Unlock the freeware info"
+    }
+   ]
+  },
+  {
+   "id": "out-of-this-world",
+   "title": "Out of this world",
+   "year": 1992,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Interplay",
+   "platform": "Apple IIGS",
+   "description": "<p>One of the best Apple IIGS conversion</p>",
+   "legacy": "Out_of_this_world",
+   "highlight": true,
+   "shots": [
+    "media/apps/out-of-this-world/01.png"
+   ],
+   "download": {
+    "file": "downloads/out-of-this-world.zip",
+    "size": 1347686
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "OOTW.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   },
+   "eggs": [
+    {
+     "keys": "[OPTION] while loading",
+     "effect": "Alternate title screen"
+    }
+   ]
+  },
+  {
+   "id": "tinies",
+   "title": "Tinies",
+   "year": 1992,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Atreid Concept",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Tinies",
+   "highlight": true,
+   "shots": [
+    "media/apps/tinies/01.png",
+    "media/apps/tinies/02.png",
+    "media/apps/tinies/03.png",
+    "media/apps/tinies/04.png",
+    "media/apps/tinies/05.png"
+   ],
+   "download": {
+    "file": "downloads/tinies.zip",
+    "size": 841467
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "THETINIES.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "wolfenstein-3d",
+   "title": "Wolfenstein 3D",
+   "year": 1992,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Ninja Force / ID",
+   "platform": "Apple IIGS",
+   "description": "<p>Last game to have been released on the IIGS</p>",
+   "legacy": "Wolfenstein_3D",
+   "highlight": true,
+   "shots": [
+    "media/apps/wolfenstein-3d/01.png",
+    "media/apps/wolfenstein-3d/02.png",
+    "media/apps/wolfenstein-3d/03.png"
+   ],
+   "download": {
+    "file": "downloads/wolfenstein-3d.zip",
+    "size": 1812257
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "WOLF3D.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "x3d",
+   "title": "X3D",
+   "year": 1992,
+   "genre": "Demo",
+   "collection": "pc",
+   "label": "DELTA",
+   "platform": "PC (MS-DOS)",
+   "description": "<p>“Multi-part mega demo on PC!” Run it with <code>/m</code> if the Sound Blaster player gives trouble.</p>",
+   "legacy": "x3d",
+   "highlight": false,
+   "shots": [
+    "media/apps/x3d/01.png",
+    "media/apps/x3d/02.png"
+   ],
+   "download": {
+    "file": "downloads/x3d.zip",
+    "size": 199119
+   },
+   "emulator": {
+    "machine": "dos",
+    "commands": [
+     "X3D"
+    ]
+   }
+  },
+  {
+   "id": "de-xmasdemo",
+   "title": "DE XmasDemo",
+   "year": 1993,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "DigitalExodus",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "DE_XmasDemo",
+   "highlight": false,
+   "shots": [
+    "media/apps/de-xmasdemo/01.png",
+    "media/apps/de-xmasdemo/02.png"
+   ],
+   "download": {
+    "file": "downloads/de-xmasdemo.zip",
+    "size": 293483
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Dexmas.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "marinetti",
+   "title": "Marinetti",
+   "year": 1993,
+   "genre": "Tool",
+   "collection": "other",
+   "label": "Marinetti",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Marinetti",
+   "highlight": false,
+   "shots": [],
+   "download": {
+    "file": "downloads/marinetti.zip",
+    "size": 2534335
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Marinetti_v3/Marinetti_v3.2MG",
+      "drive": "hard1",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "megademo",
+   "title": "MegaDemo",
+   "year": 1993,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "NinjaForce",
+   "platform": "Apple IIGS",
+   "description": "<p>Ninja Force Mega Demo</p>",
+   "legacy": "MegaDemo",
+   "highlight": true,
+   "shots": [
+    "media/apps/megademo/01.png"
+   ],
+   "download": {
+    "file": "downloads/megademo.zip",
+    "size": 1820121
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "NFCDemoDrive.2mg",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "super-mario-bros",
+   "title": "Super Mario Bros",
+   "year": 1993,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Lucas S.",
+   "platform": "Apple IIGS",
+   "description": "<p>Classic Nintendo game port</p>",
+   "legacy": "Super_Mario_Bros",
+   "highlight": false,
+   "shots": [
+    "media/apps/super-mario-bros/01.png",
+    "media/apps/super-mario-bros/02.png"
+   ],
+   "download": {
+    "file": "downloads/super-mario-bros.zip",
+    "size": 679145
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SMB.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "opale-demo",
+   "title": "Opale Demo",
+   "year": 1994,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Brutal Deluxe",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Opale_Demo",
+   "highlight": false,
+   "shots": [
+    "media/apps/opale-demo/01.png",
+    "media/apps/opale-demo/02.png",
+    "media/apps/opale-demo/03.png"
+   ],
+   "download": {
+    "file": "downloads/opale-demo.zip",
+    "size": 694035
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "Opale.2MG",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "lemmings",
+   "title": "Lemmings",
+   "year": 1996,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Brutal Deluxe",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Lemmings",
+   "highlight": false,
+   "shots": [
+    "media/apps/lemmings/01.png"
+   ],
+   "download": {
+    "file": "downloads/lemmings.zip",
+    "size": 2024786
+   },
+   "hardDisk": true,
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "LemminGS.2mg",
+      "drive": "hard1",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "gnarly-golf",
+   "title": "Gnarly Golf",
+   "year": null,
+   "genre": "Game",
+   "collection": "other",
+   "label": "",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Gnarly_Golf",
+   "highlight": false,
+   "shots": [
+    "media/apps/gnarly-golf/01.png"
+   ],
+   "download": {
+    "file": "downloads/gnarly-golf.zip",
+    "size": 334486
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "GGOLF1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "GGOLF2.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "gs-sales",
+   "title": "GS Sales",
+   "year": null,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "GS_Sales",
+   "highlight": false,
+   "shots": [],
+   "download": {
+    "file": "downloads/gs-sales.zip",
+    "size": 674277
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "GSSALES1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "GSSALES2.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "marble-madness",
+   "title": "Marble Madness",
+   "year": null,
+   "genre": "Game",
+   "collection": "other",
+   "label": "",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Marble_Madness",
+   "highlight": false,
+   "shots": [
+    "media/apps/marble-madness/01.png"
+   ],
+   "download": {
+    "file": "downloads/marble-madness.zip",
+    "size": 242647
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "MARCRK.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "sensei",
+   "title": "Sensei",
+   "year": null,
+   "genre": "Game",
+   "collection": "other",
+   "label": "F.U.C.K.",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Sensei",
+   "highlight": false,
+   "shots": [
+    "media/apps/sensei/01.png"
+   ],
+   "download": {
+    "file": "downloads/sensei.zip",
+    "size": 371285
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SENSEI.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "skate-or-die",
+   "title": "Skate Or Die",
+   "year": null,
+   "genre": "Game",
+   "collection": "other",
+   "label": "",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Skate_Or_Die",
+   "highlight": false,
+   "shots": [
+    "media/apps/skate-or-die/01.png"
+   ],
+   "download": {
+    "file": "downloads/skate-or-die.zip",
+    "size": 676525
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SOD.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "zanygolf",
+   "title": "ZanyGolf",
+   "year": null,
+   "genre": "Game",
+   "collection": "other",
+   "label": "",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "ZanyGolf",
+   "highlight": false,
+   "shots": [
+    "media/apps/zanygolf/01.png"
+   ],
+   "download": {
+    "file": "downloads/zanygolf.zip",
+    "size": 532653
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ZANYGOLF.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  }
+ ]
+}

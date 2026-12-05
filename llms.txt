@@ -1,0 +1,99 @@
+# Free Tools Association (FTA)
+
+> Archive of the Apple II and Apple IIGS demos, games and tools made by the Free Tools Association (FTA), a French group active from 1987 to 1992, with releases under the ACS and SSS labels, plus other Apple II/IIGS programs from their disk boxes and their later PC demos (DELTA). Every title can be played in the browser (MAME or js-dos emulation) or downloaded as original disk images.
+
+## Pages
+
+- [Apps](https://2026.freetoolsassociation.com/): FTA productions, by year
+- [Apple II & IIGS](https://2026.freetoolsassociation.com/?c=other): other groups and publishers
+- [PC](https://2026.freetoolsassociation.com/?c=pc): the DELTA demos for the PC (1992–1993)
+- [About](https://2026.freetoolsassociation.com/about.html): the team, labels, membership cards, photos, press clippings, reviews and ads, underground crack screens
+- [Catalog as JSON](https://2026.freetoolsassociation.com/data/apps.json): machine-readable list of every title
+
+## FTA productions
+
+- [Apocalyptic Cracking Squadron](https://2026.freetoolsassociation.com/apps/apocalyptic-cracking-squadron.html): 1987, ACS, Apple II, Tool. Disk utilities
+- [ChopperMan](https://2026.freetoolsassociation.com/apps/chopperman.html): 1987, Second Sight Software, Apple II, Game. Unfinished chopper game
+- [Flobynoid](https://2026.freetoolsassociation.com/apps/flobynoid.html): 1987, SSS, Apple II, Game. This was the first major development of the team on the Apple II : the game included 100 levels, a level-editor (hence its tagline the "buildable break-out"!), and a end-game animation that no-one has ever seen!
+- [Flobynoid Demo](https://2026.freetoolsassociation.com/apps/flobynoid-demo.html): 1987, SSS, Apple II, Game. Salvaged by Deckard!
+- [Memory Comparer](https://2026.freetoolsassociation.com/apps/memory-comparer.html): 1987, ACS, Apple II, Tool. Memory Comparison Utility
+- [Music Disk](https://2026.freetoolsassociation.com/apps/music-disk.html): 1987, ACS, Apple II, Tool. Music disk
+- [Utilitaires ACS](https://2026.freetoolsassociation.com/apps/utilitaires-acs.html): 1987, ACS, Apple II, Tool
+- [ACS Apple ][ Demo](https://2026.freetoolsassociation.com/apps/acs-apple-ii-demo.html): 1988, ACS, Apple II, Demo. First ACS Demo on Apple 2 (and the last!)
+- [ACS Demo Disk 1](https://2026.freetoolsassociation.com/apps/acs-demo-disk-1.html): 1988, ACS, Apple IIGS, Demo. First Demos on 2GS
+- [DPME 8](https://2026.freetoolsassociation.com/apps/dpme-8.html): 1988, ACS/GDF, Apple II, Tool. First Intro demo
+- [DPME 9](https://2026.freetoolsassociation.com/apps/dpme-9.html): 1988, ACS/GDF, Apple II, Tool
+- [Speedy Smith](https://2026.freetoolsassociation.com/apps/speedy-smith.html): 1988, EL MATHOS, Apple IIGS, Tool. The ancestor of Photonix
+- [ACS Demo Disk 2](https://2026.freetoolsassociation.com/apps/acs-demo-disk-2.html): 1989, ACS, Apple IIGS, Demo. Other early IIGS demos
+- [BeamDemo](https://2026.freetoolsassociation.com/apps/beamdemo.html): 1989, ACS/GSA, Apple IIGS, Demo. A light XMas demo
+- [Best of ][ Volume 1](https://2026.freetoolsassociation.com/apps/best-of-ii-volume-1.html): 1989, ACS, Apple IIGS, Game. Collection of Apple 2 Classic Games
+- [Best of ][ Volume 2](https://2026.freetoolsassociation.com/apps/best-of-ii-volume-2.html): 1989, ACS, Apple IIGS, Game. Collection of Apple 2 Classic Games
+- [Fontrix 2GS](https://2026.freetoolsassociation.com/apps/fontrix-2gs.html): 1989, ACS, Apple IIGS, Tool. A font utility based on the famous Apple II program
+- [Lode Runner GS](https://2026.freetoolsassociation.com/apps/lode-runner-gs.html): 1989, ACS, Apple IIGS, Game. Another demo based on an famous Apple II game
+- [Mini Prix](https://2026.freetoolsassociation.com/apps/mini-prix.html): 1989, PAD, Apple IIGS, Game. A very realistic racing game simulation that did not want to compromise the fluidity of the control for the graphic immersion of the player !
+- [Mortville Manor GS](https://2026.freetoolsassociation.com/apps/mortville-manor-gs.html): 1989, SSS, Apple IIGS, Game. Tentative port of an AtariST Game ( IIGS version )
+- [Music Disk GS](https://2026.freetoolsassociation.com/apps/music-disk-gs.html): 1989, ACS, Apple IIGS, Demo. GS Ripped Music
+- [Nucleus](https://2026.freetoolsassociation.com/apps/nucleus.html): 1989, FTA, Apple IIGS, Demo. The demo that has made FTA the famous beyond their Dijon & Aix-Les-Bains hideouts !
+- [Nucleus (original)](https://2026.freetoolsassociation.com/apps/nucleus-original.html): 1989, FTA, Apple IIGS, Demo. The original version ROM01 (not working on ROM03)
+- [Photonix](https://2026.freetoolsassociation.com/apps/photonix.html): 1989, FTA, Apple IIGS, Tool. One of the successes of the first version of Nucleus was its very fast loading routines (even though most of the users only know the ROM03 version which does not include them!) Those fast routines came originally from SpeedySmith, a very fast disk copier but with limited features and raw (not to say crude) interface.
+- [Space Harrier](https://2026.freetoolsassociation.com/apps/space-harrier.html): 1989, FTA, Apple IIGS, Game. At a time where there was no video console at home, arcade gaming was the only way to get a fully immersive experience, and Space Harrier was one of our favourite games.
+- [Spectral Goodies](https://2026.freetoolsassociation.com/apps/spectral-goodies.html): 1989, ACS, Apple IIGS, Tool. Set of Apple ][GS Utilities
+- [SPK Game](https://2026.freetoolsassociation.com/apps/spk-game.html): 1989, ACS, Apple IIGS, Game. The first and only SPK Game!
+- [Star Wizard](https://2026.freetoolsassociation.com/apps/star-wizard.html): 1989, EL MATHOS, Apple IIGS, Game. With friends from Savoie, Pierre and Dany developed this state-of-the art 3D real time game (released, under the Sergent Claude label).
+- [Blue Helmet](https://2026.freetoolsassociation.com/apps/blue-helmet.html): 1990, FTA, Apple IIGS, Game. FTA Members have always been fan of racing games: during the development of Photonix, only watching F1 GP Race could distract the team!
+- [Bulla Demo](https://2026.freetoolsassociation.com/apps/bulla-demo.html): 1990, FTA, Apple IIGS, Demo. Lots of demo !
+- [California Demo](https://2026.freetoolsassociation.com/apps/california-demo.html): 1990, MRZ, Apple IIGS, Demo. Let's play the Beach Boys!
+- [Modulae](https://2026.freetoolsassociation.com/apps/modulae.html): 1990, FTA, Apple IIGS, Demo. Quite often,a demo starts from a set of small and independent routines developed without any idea on where they could be used.
+- [Photonix II](https://2026.freetoolsassociation.com/apps/photonix-ii.html): 1990, FTA, Apple IIGS, Tool. Commercial version of Photonix
+- [Poms Animations](https://2026.freetoolsassociation.com/apps/poms-animations.html): 1990, SSS, Apple IIGS, Demo. To bring some coolness to their companion disks, editors of the French Toolbox and Pom's magazines contacted us to add some fancy animations at the disk boot up.
+- [SoundEditor](https://2026.freetoolsassociation.com/apps/soundeditor.html): 1990, SSS, Apple IIGS, Tool. Small tool to create/edit sound samples
+- [Tool219](https://2026.freetoolsassociation.com/apps/tool219.html): 1990, FTA, Apple IIGS, Tool. YES : A "tool" by the FTA !!!
+- [XMAS Demo](https://2026.freetoolsassociation.com/apps/xmas-demo.html): 1990, FTA/MRZ, Apple IIGS, Demo. After the success of our early programs, we kept on experimenting new techniques to go beyond what we had already done : new options were made possible by having a finer control over the Apple IIGS hardware (pedal to the metal!), but on the other hand, it meant reprogramming almost every aspect of the computer.
+- [Boucin Ferno](https://2026.freetoolsassociation.com/apps/boucin-ferno.html): 1991, FTA, Apple IIGS, Game. Marble madness look alike
+- [DELTA Demo](https://2026.freetoolsassociation.com/apps/delta-demo.html): 1991, FTA/MRZ, Apple IIGS, Demo. The final demo from the FTA Even if it looks like a simple demo (as there's just one part), the Delta Demo contained some highly tuned code.
+- [Fun Columns](https://2026.freetoolsassociation.com/apps/fun-columns.html): 1991, FTA, Apple IIGS, Game. CDA/P8/P16 App
+- [Oil Landers](https://2026.freetoolsassociation.com/apps/oil-landers.html): 1991, FTA, Apple IIGS, Game. Stellar 7 like game!
+- [Zip NDA](https://2026.freetoolsassociation.com/apps/zip-nda.html): 1991, FTA, Apple IIGS, Tool. Tool for the IIGS hardware acceleraor
+- [Noise Tracker](https://2026.freetoolsassociation.com/apps/noise-tracker.html): 1992, FTA, Apple IIGS, Tool. The music from the Delta demo was composed on an Amiga, as there was no similar tool available of the IIGS.
+
+## Other Apple II & IIGS programs
+
+- [Karateka](https://2026.freetoolsassociation.com/apps/karateka.html): 1984, Broderbund, Apple II, Game
+- [Lode Runner](https://2026.freetoolsassociation.com/apps/lode-runner.html): 1984, Broderbund, Apple II, Game. Lode Runner Compilation
+- [Sales Demo](https://2026.freetoolsassociation.com/apps/sales-demo.html): 1986, Apple, Apple IIGS, Demo. Original Sales Demo
+- [Protector 3.0](https://2026.freetoolsassociation.com/apps/protector-3-0.html): 1987, Sensible Software, Apple II, Tool
+- [Test Drive](https://2026.freetoolsassociation.com/apps/test-drive.html): 1988, Activision, Apple II, Game
+- [Arkanoid](https://2026.freetoolsassociation.com/apps/arkanoid.html): 1989, Taito, Apple IIGS, Game
+- [Batte Chess (Optimized)](https://2026.freetoolsassociation.com/apps/batte-chess-optimized.html): 1989, Interplay, Apple IIGS, Game. Spy Network version : without disk access during the game!
+- [Dungeon Master](https://2026.freetoolsassociation.com/apps/dungeon-master.html): 1989, FTL, Apple IIGS, Game
+- [ECC Demo](https://2026.freetoolsassociation.com/apps/ecc-demo.html): 1990, ECC, Apple IIGS, Demo
+- [NoDrugs](https://2026.freetoolsassociation.com/apps/nodrugs.html): 1990, Weaky, Apple IIGS, Demo
+- [Pick'n Pile](https://2026.freetoolsassociation.com/apps/pickn-pile.html): 1990, Ubisoft/Atreid Concept, Apple IIGS, Game. First game from Atreid Concept/Kalisto
+- [Rastan](https://2026.freetoolsassociation.com/apps/rastan.html): 1990, Taito, Apple IIGS, Game. Nice Intro demo!
+- [RGB Demo](https://2026.freetoolsassociation.com/apps/rgb-demo.html): 1990, Teaser, Apple IIGS, Demo. Boots GS/OS from the hard disk: open the RGB.DEMO disk in the Finder and run BOINK .
+- [Summer 1990 Demo](https://2026.freetoolsassociation.com/apps/summer-1990-demo.html): 1990, Bullwinkle Moose, Apple IIGS, Demo
+- [GS/OS](https://2026.freetoolsassociation.com/apps/gs-os.html): 1991, Apple, Apple IIGS, Tool. GS/OS System Disk
+- [Space Shark](https://2026.freetoolsassociation.com/apps/space-shark.html): 1991, Miami Production, Apple IIGS, Game. press C for Space Cucumber
+- [Task Force](https://2026.freetoolsassociation.com/apps/task-force.html): 1991, Britannica Software, Apple IIGS, Game
+- [Cogito](https://2026.freetoolsassociation.com/apps/cogito.html): 1992, Atreid Concept, Apple IIGS, Game
+- [Out of this world](https://2026.freetoolsassociation.com/apps/out-of-this-world.html): 1992, Interplay, Apple IIGS, Game. One of the best Apple IIGS conversion
+- [Tinies](https://2026.freetoolsassociation.com/apps/tinies.html): 1992, Atreid Concept, Apple IIGS, Game
+- [Wolfenstein 3D](https://2026.freetoolsassociation.com/apps/wolfenstein-3d.html): 1992, Ninja Force / ID, Apple IIGS, Game. Last game to have been released on the IIGS
+- [DE XmasDemo](https://2026.freetoolsassociation.com/apps/de-xmasdemo.html): 1993, DigitalExodus, Apple IIGS, Demo
+- [Marinetti](https://2026.freetoolsassociation.com/apps/marinetti.html): 1993, Marinetti, Apple IIGS, Tool
+- [MegaDemo](https://2026.freetoolsassociation.com/apps/megademo.html): 1993, NinjaForce, Apple IIGS, Demo. Ninja Force Mega Demo
+- [Super Mario Bros](https://2026.freetoolsassociation.com/apps/super-mario-bros.html): 1993, Lucas S., Apple IIGS, Game. Classic Nintendo game port
+- [Opale Demo](https://2026.freetoolsassociation.com/apps/opale-demo.html): 1994, Brutal Deluxe, Apple IIGS, Demo
+- [Lemmings](https://2026.freetoolsassociation.com/apps/lemmings.html): 1996, Brutal Deluxe, Apple IIGS, Game
+- [Gnarly Golf](https://2026.freetoolsassociation.com/apps/gnarly-golf.html): Apple IIGS, Game
+- [GS Sales](https://2026.freetoolsassociation.com/apps/gs-sales.html): Apple IIGS, Demo
+- [Marble Madness](https://2026.freetoolsassociation.com/apps/marble-madness.html): Apple IIGS, Game
+- [Sensei](https://2026.freetoolsassociation.com/apps/sensei.html): F.U.C.K., Apple IIGS, Game
+- [Skate Or Die](https://2026.freetoolsassociation.com/apps/skate-or-die.html): Apple IIGS, Game
+- [ZanyGolf](https://2026.freetoolsassociation.com/apps/zanygolf.html): Apple IIGS, Game
+
+## PC demos
+
+- [Blue Sky](https://2026.freetoolsassociation.com/apps/blue-sky.html): 1992, DELTA, PC (MS-DOS), Demo. “Doomlike volumetric mapping!” Run it with /t bozonew.blk for the alternate texture, or /m without sound.
+- [DELTA PC disk](https://2026.freetoolsassociation.com/apps/delta-pc.html): 1992, DELTA, PC (MS-DOS), Demo. The DELTA PC disk: a menu launching Blue Sky, X3D and the group’s smaller PC effects and intros.
+- [X3D](https://2026.freetoolsassociation.com/apps/x3d.html): 1992, DELTA, PC (MS-DOS), Demo. “Multi-part mega demo on PC!” Run it with /m if the Sound Blaster player gives trouble.

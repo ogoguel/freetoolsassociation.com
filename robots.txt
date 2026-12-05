@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /emu/
+Disallow: /downloads/
+Disallow: /play.html
+
+Sitemap: https://2026.freetoolsassociation.com/sitemap.xml

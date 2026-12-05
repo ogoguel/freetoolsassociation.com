@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play · Free Tools Association</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.svg?v=f52a69291b" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css?v=990bdc97b0">
+</head>
+<body class="player">
+<div class="player-bar">
+  <a id="back" href="./">← Back</a>
+  <span class="title" id="title"></span>
+  <span class="sp"></span>
+  <button id="restart" type="button">Restart</button>
+  <button id="fs" type="button">Fullscreen</button>
+</div>
+<div class="stage">
+  <div class="screen" id="screen">
+    <canvas id="canvas" tabindex="0" width="704" height="462"></canvas>
+    <button class="overlay" id="overlay" type="button"></button>
+  </div>
+</div>
+<div class="status" id="status">Loading…</div>
+
+<script type="module">
+import { loadApps, esc, PLAY_ICON } from "./assets/site.js?v=21b504c89d";
+import { readZipEntry, readZipAll } from "./assets/unzip.js?v=f7eb979f90";
+
+// MAME (Emscripten builds) and ROM sets live in emu/, see tools/sync_mame.sh.
+const EMU = "emu/";
+// apple2gs.js has the IIGS driver; retro.js has the Apple IIe (+ Disk II card)
+const MACHINES = {
+  // driver apple2gsr1 = IIGS ROM 01 (342-0077-B), from the apple2gs.zip set; ROM 03 broke some FTA titles (e.g. Nucleus)
+  apple2gs: { engine: "apple2gs", driver: "apple2gsr1", name: "an Apple IIGS (ROM 01)", roms: ["apple2gs.zip"], resolution: "704x462", size: "55 MB",
+    args: ["-ramsize", "8M"], // ROM 01 defaults to 1.25 MB: too little for Wolfenstein 3D, Lemmings…
+    keys: "Apple keys: <kbd>Alt</kbd> = Open-Apple, <kbd>Alt Gr</kbd>/<kbd>Option</kbd> = Option." },
+  dos: { engine: "js-dos", name: "a PC in DOSBox (js-dos)", resolution: "640x480", size: "2 MB",
+    keys: "<kbd>Ctrl</kbd>+<kbd>F10</kbd> releases the mouse." },
+  apple2e: { engine: "retro", name: "an Apple IIe", roms: ["apple2e.zip", "d2fdc.zip", "a2diskiing.zip"], resolution: "560x384", mouse: false, size: "57 MB",
+    args: ["-sl4", ""], // default slot 4 is a Mockingboard, whose speech chip ROM we don't ship
+    keys: "Joystick buttons: <kbd>Alt</kbd> / <kbd>Alt Gr</kbd>." },
+};
+
+// 2IMG container -> raw ProDOS-order blocks (MAME's IDE hard disk wants the bare image).
+function rawBlocks(data) {
+  if (data[0] === 0x32 && data[1] === 0x49 && data[2] === 0x4d && data[3] === 0x47) { // "2IMG"
+    const v = new DataView(data.buffer, data.byteOffset, data.byteLength);
+    const off = v.getUint32(0x18, true), len = v.getUint32(0x1c, true);
+    return data.subarray(off, off + (len || data.length - off));
+  }
+  return data;
+}
+const statusEl = document.getElementById("status");
+const overlay = document.getElementById("overlay");
+const status = (t, err = false) => { statusEl.innerHTML = t; statusEl.classList.toggle("err", err); };
+const fail = (t) => { status(t, true); overlay.classList.remove("loading"); overlay.innerHTML = `<span class="big">Can’t start</span>`; };
+
+const params = new URLSearchParams(location.search);
+const id = params.get("id");
+// Dev-only: screenshot capture (tools/capture.js), never on the public site
+const capture = params.has("capture") && /^(127\.0\.0\.1|localhost)$/.test(location.hostname)
+  ? await import("./tools/capture.js") : null;
+const app = (await loadApps()).find((a) => a.id === id);
+document.getElementById("fs").onclick = () => document.getElementById("screen").requestFullscreen?.();
+document.getElementById("restart").onclick = () => location.reload();
+
+if (!app || !app.emulator) {
+  fail(app ? "This title can’t run in the browser yet; use the disk download." : `Unknown app “${esc(id)}”.`);
+} else {
+  const pageTitle = `${app.title} · Play · Free Tools Association`;
+  document.title = pageTitle;
+  // MAME renames the tab to "Apple IIgs (ROM01) [apple2gsr1] - MAME …"; keep ours
+  new MutationObserver(() => { if (document.title !== pageTitle) document.title = pageTitle; })
+    .observe(document.querySelector("title"), { childList: true });
+  document.getElementById("title").textContent = `${app.title} (${app.year})`;
+  document.getElementById("back").href = `apps/${encodeURIComponent(app.id)}.html`;
+  if (app.shots[0]) overlay.style.backgroundImage = `linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),url("${app.shots[0]}")`;
+  overlay.innerHTML = `<span class="big"><span class="ring">${PLAY_ICON.replace(/14/g, "26")}</span>Click to start</span>`;
+  const m = MACHINES[app.emulator.machine] || MACHINES.apple2gs;
+  const [rw, rh] = m.resolution.split("x");
+  const screenEl = document.getElementById("screen");
+  screenEl.style.aspectRatio = `${rw} / ${rh}`;
+  screenEl.style.setProperty("--ar", rw / rh);
+  status(`Runs on ${m.name.replace(/^an? /, m.engine === "js-dos" ? "a " : "an emulated ")}. First start downloads about ${m.size}.`);
+  overlay.addEventListener("click", start, { once: true });
+  if (capture) setTimeout(start); // after the rest of this module (JSDOS…) is initialized
+}
+
+async function fetchBytes(url, what) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(`${what}: HTTP ${r.status}`);
+  return new Uint8Array(await r.arrayBuffer());
+}
+
+// js-dos 6.22 (DOSBox compiled to WebAssembly). Loaded from unpkg, not jsDelivr: js-dos finds its .wasm.js by
+// replacing the first ".js" in the URL, which on cdn.jsdelivr.net hits the host name.
+const JSDOS = "https://unpkg.com/js-dos@6.22.60/dist/";
+
+async function startDos() {
+  status("Starting DOSBox…");
+  await new Promise((ok, ko) => {
+    const s = document.createElement("script");
+    s.src = JSDOS + "js-dos.js";
+    s.onload = ok;
+    s.onerror = () => ko(new Error("Couldn’t load js-dos."));
+    document.body.appendChild(s);
+  });
+  // js-dos's own fs.extract() crashes on these archives, so unzip here and write each file
+  const files = await readZipAll(await fetchBytes(app.download.file, "Archive"));
+  const canvas = document.getElementById("canvas");
+  // js-dos 6.22 wants a plain (non-async) ready callback
+  const ci = await new Promise((ok, ko) => {
+    Dos(canvas, { wdosboxUrl: JSDOS + "wdosbox.js", autolock: false, onerror: (m) => ko(new Error(String(m))) })
+      .ready((fs, main) => {
+        for (const f of files) fs.createFile(f.name, f.data);
+        main(app.emulator.commands.flatMap((c) => ["-c", c])).then(ok, ko);
+      });
+  });
+  window.ci = ci;
+  if (capture) capture.afterStartDos(ci, app);
+  overlay.remove();
+  canvas.focus();
+  status(`Running. Click the screen to capture the keyboard. ${MACHINES.dos.keys}`);
+}
+
+async function start() {
+  overlay.classList.add("loading");
+  overlay.innerHTML = `<span class="big">Loading…</span>`;
+  if (app.emulator.machine === "dos") {
+    try { await startDos(); } catch (err) { fail(esc(err.message || err)); }
+    return;
+  }
+  try {
+    const m = MACHINES[app.emulator.machine] || MACHINES.apple2gs;
+    const probe = await fetch(EMU + m.engine + ".js", { method: "HEAD" });
+    if (!probe.ok) throw new Error(`The emulator runtime isn’t installed on this server (emu/${m.engine}.js is missing).`);
+    status("Fetching ROMs and disk…");
+    const [zip, ...roms] = await Promise.all([
+      fetchBytes(app.download.file, "Disk"),
+      ...m.roms.map((r) => fetchBytes(EMU + "roms/" + r, "ROM " + r)),
+    ]);
+    const disks = [];
+    let hasHd = false;
+    for (const d of app.emulator.disks) {
+      // a disk can come from another title's archive (e.g. RGB Demo boots the GS/OS hard disk)
+      const src = d.from ? await fetchBytes((await loadApps()).find((a) => a.id === d.from).download.file, "Disk " + d.from) : zip;
+      let data = await readZipEntry(src, d.zipIndex);
+      let ext = d.entry.split(".").pop().toLowerCase();
+      if (d.drive.startsWith("hard")) {
+        // hard-disk images go on a CFFA 2.0 card (IDE) in slot 7
+        data = rawBlocks(data);
+        ext = "hdv";
+        hasHd = true;
+      }
+      disks.push({ path: `/disks/${d.drive}.${ext}`, drive: d.drive, data });
+    }
+
+    const cffa = hasHd ? await fetchBytes(EMU + "roms/a2cffa2.zip", "CFFA 2.0 ROM") : null;
+    const canvas = document.getElementById("canvas");
+    const e = app.emulator;
+    const mouse = e.mouse ?? m.mouse ?? true;
+    const args = [e.driver || m.driver || e.machine, "-rompath", "/roms", "-window", "-nokeepaspect",
+      "-resolution", e.resolution || m.resolution, "-video", "bgfx", "-sound", "js", "-skip_gameinfo",
+      mouse ? "-mouse" : "-nomouse", ...(hasHd ? ["-sl7", "cffa2"] : []), ...(m.args || []), ...(e.args || []), ...(capture ? capture.mameArgs : [])];
+    for (const d of disks) args.push("-" + d.drive, d.path);
+
+    const log = [];
+    window.mameLog = log;
+    window.Module = {
+      canvas,
+      arguments: args,
+      locateFile: (p) => EMU + p,
+      print: (t) => log.push(t),
+      printErr: (t) => { log.push(t); if (/missing|not found|Aborted|error loading/i.test(t) && !/nonexistent driver/.test(t)) status(esc(t), true); },
+      setStatus: (t) => { if (t) status(esc(t)); },
+      preRun: [() => {
+        FS.mkdir("/roms"); m.roms.forEach((r, k) => FS.writeFile("/roms/" + r, roms[k]));
+        if (cffa) FS.writeFile("/roms/a2cffa2.zip", cffa);
+        FS.mkdir("/disks"); for (const d of disks) FS.writeFile(d.path, d.data);
+        if (capture) capture.preRun(FS);
+      }],
+      onRuntimeInitialized: () => {
+        overlay.remove();
+        canvas.focus();
+        status(`Running. Click the screen to capture the keyboard${mouse ? " and mouse; <kbd>Esc</kbd> releases the mouse" : ""}. ${m.keys}`);
+        if (capture) capture.afterStart(FS, app, status);
+      },
+    };
+    // emulators preventDefault() on mousedown; make sure the canvas keeps keyboard focus
+    canvas.addEventListener("pointerdown", () => canvas.focus({ preventScroll: true }));
+    status("Starting MAME…");
+    await new Promise((ok, ko) => {
+      const s = document.createElement("script");
+      s.src = EMU + m.engine + ".js";
+      s.onload = ok;
+      s.onerror = () => ko(new Error("Couldn’t load the emulator script."));
+      document.body.appendChild(s);
+    });
+  } catch (err) {
+    fail(esc(err.message || err));
+  }
+}
+</script>
+</body>
+</html>
