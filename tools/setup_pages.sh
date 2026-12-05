@@ -6,6 +6,12 @@ set -eu
 DOMAIN="${DOMAIN:-2026.freetoolsassociation.com}"
 REPO="$(gh repo view --json nameWithOwner -q .nameWithOwner)"
 if [ "${1:-}" = "--https" ]; then
+  STATE="$(gh api "repos/$REPO/pages" -q '.https_certificate.state // "none"')"
+  if [ "$STATE" != "approved" ]; then
+    echo "HTTPS certificate for $DOMAIN: $STATE (needs: approved)." >&2
+    echo "It is issued once the site is deployed and the DNS check passes in Settings > Pages; try again later." >&2
+    exit 1
+  fi
   gh api -X PUT "repos/$REPO/pages" -F https_enforced=true
   gh api "repos/$REPO/pages" -q '"https_enforced: \(.https_enforced)  url: \(.html_url)"'
   exit 0
