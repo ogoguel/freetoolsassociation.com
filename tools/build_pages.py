@@ -30,7 +30,7 @@ COLLECTIONS = {  # keep in sync with COLLECTIONS in assets/site.js
 }
 PLAY_ICON = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg>'
 FOOTER = """<footer class="site-footer"><div class="wrap">
-  <span>© 1987–2026 Free Tools Association · <a href="mailto:webmaster@freetoolsassociation.com">webmaster@freetoolsassociation.com</a></span>
+  <span>© 1987–2026 Free Tools Association · <a href="mailto:webmaster@freetoolsassociation.com">webmaster@freetoolsassociation.com</a> · <a href="http://legacy.freetoolsassociation.com">Legacy site</a></span>
   <span>In-browser emulation by <a href="https://www.mamedev.org/" target="_blank" rel="noopener">MAME</a> and <a href="https://js-dos.com/" target="_blank" rel="noopener">js-dos</a></span>
 </div></footer>"""
 
