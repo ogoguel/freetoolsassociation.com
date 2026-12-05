@@ -3,4 +3,4 @@ Disallow: /emu/
 Disallow: /downloads/
 Disallow: /play.html
 
-Sitemap: https://2026.freetoolsassociation.com/sitemap.xml
+Sitemap: https://www.freetoolsassociation.com/sitemap.xml

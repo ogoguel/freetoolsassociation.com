@@ -1,4 +1,4 @@
-# Deploy the static site to GitHub Pages (custom domain 2026.freetoolsassociation.com).
+# Deploy the static site to GitHub Pages (custom domain www.freetoolsassociation.com).
 # One-time setup: tools/setup_pages.sh, DNS at IONOS (see README.md, "Deploy").
 name: Deploy to GitHub Pages
 

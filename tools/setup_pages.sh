@@ -3,7 +3,7 @@
 #   Usage: ./tools/setup_pages.sh            (before the DNS change at IONOS)
 #          ./tools/setup_pages.sh --https    (once GitHub has issued the certificate)
 set -eu
-DOMAIN="${DOMAIN:-2026.freetoolsassociation.com}"
+DOMAIN="${DOMAIN:-www.freetoolsassociation.com}"
 REPO="$(gh repo view --json nameWithOwner -q .nameWithOwner)"
 if [ "${1:-}" = "--https" ]; then
   STATE="$(gh api "repos/$REPO/pages" -q '.https_certificate.state // "none"')"

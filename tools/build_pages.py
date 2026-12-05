@@ -22,7 +22,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://2026.freetoolsassociation.com/"
+SITE = "https://www.freetoolsassociation.com/"
 COLLECTIONS = {  # keep in sync with COLLECTIONS in assets/site.js
     "fta": ("FTA", "./"),
     "other": ("Apple II & IIGS", "./?c=other"),
