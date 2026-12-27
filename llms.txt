@@ -55,17 +55,24 @@
 - [Oil Landers](https://www.freetoolsassociation.com/apps/oil-landers.html): 1991, FTA, Apple IIGS, Game. Stellar 7 like game!
 - [Zip NDA](https://www.freetoolsassociation.com/apps/zip-nda.html): 1991, FTA, Apple IIGS, Tool. Tool for the IIGS hardware acceleraor
 - [Noise Tracker](https://www.freetoolsassociation.com/apps/noise-tracker.html): 1992, FTA, Apple IIGS, Tool. The music from the Delta demo was composed on an Amiga, as there was no similar tool available of the IIGS.
+- [XMAS Demo 2026](https://www.freetoolsassociation.com/apps/xmas-demo-2026.html): 2026, FTA/Claude, Apple IIGS, Demo. Thirty-six years after the original XMAS Demo , here is a new one for the same machine: a stock Apple IIGS with 4 MB of RAM.
+- [Flobynoid 2027](https://www.freetoolsassociation.com/apps/flobynoid-2027.html): 2027, SSS, Apple II, Game. Forty years later, Flobynoid gets a new ball!
 
 ## Other Apple II & IIGS programs
 
 - [Karateka](https://www.freetoolsassociation.com/apps/karateka.html): 1984, Broderbund, Apple II, Game
 - [Lode Runner](https://www.freetoolsassociation.com/apps/lode-runner.html): 1984, Broderbund, Apple II, Game. Lode Runner Compilation
+- [GS Sales](https://www.freetoolsassociation.com/apps/gs-sales.html): 1986, Apple, Apple IIGS, Demo
 - [Sales Demo](https://www.freetoolsassociation.com/apps/sales-demo.html): 1986, Apple, Apple IIGS, Demo. Original Sales Demo
 - [Protector 3.0](https://www.freetoolsassociation.com/apps/protector-3-0.html): 1987, Sensible Software, Apple II, Tool
+- [Marble Madness](https://www.freetoolsassociation.com/apps/marble-madness.html): 1988, Electronic Arts, Apple IIGS, Game
+- [Skate Or Die](https://www.freetoolsassociation.com/apps/skate-or-die.html): 1988, Electronic Arts, Apple IIGS, Game
 - [Test Drive](https://www.freetoolsassociation.com/apps/test-drive.html): 1988, Activision, Apple II, Game
+- [ZanyGolf](https://www.freetoolsassociation.com/apps/zanygolf.html): 1988, Electronic Arts, Apple IIGS, Game
 - [Arkanoid](https://www.freetoolsassociation.com/apps/arkanoid.html): 1989, Taito, Apple IIGS, Game
 - [Batte Chess (Optimized)](https://www.freetoolsassociation.com/apps/batte-chess-optimized.html): 1989, Interplay, Apple IIGS, Game. Spy Network version : without disk access during the game!
 - [Dungeon Master](https://www.freetoolsassociation.com/apps/dungeon-master.html): 1989, FTL, Apple IIGS, Game
+- [Gnarly Golf](https://www.freetoolsassociation.com/apps/gnarly-golf.html): 1989, Britannica Software, Apple IIGS, Game
 - [ECC Demo](https://www.freetoolsassociation.com/apps/ecc-demo.html): 1990, ECC, Apple IIGS, Demo
 - [NoDrugs](https://www.freetoolsassociation.com/apps/nodrugs.html): 1990, Weaky, Apple IIGS, Demo
 - [Pick'n Pile](https://www.freetoolsassociation.com/apps/pickn-pile.html): 1990, Ubisoft/Atreid Concept, Apple IIGS, Game. First game from Atreid Concept/Kalisto
@@ -73,6 +80,7 @@
 - [RGB Demo](https://www.freetoolsassociation.com/apps/rgb-demo.html): 1990, Teaser, Apple IIGS, Demo. Boots GS/OS from the hard disk: open the RGB.DEMO disk in the Finder and run BOINK .
 - [Summer 1990 Demo](https://www.freetoolsassociation.com/apps/summer-1990-demo.html): 1990, Bullwinkle Moose, Apple IIGS, Demo
 - [GS/OS](https://www.freetoolsassociation.com/apps/gs-os.html): 1991, Apple, Apple IIGS, Tool. GS/OS System Disk
+- [Sensei](https://www.freetoolsassociation.com/apps/sensei.html): 1991, Miami Software, Apple IIGS, Game
 - [Space Shark](https://www.freetoolsassociation.com/apps/space-shark.html): 1991, Miami Production, Apple IIGS, Game. press C for Space Cucumber
 - [Task Force](https://www.freetoolsassociation.com/apps/task-force.html): 1991, Britannica Software, Apple IIGS, Game
 - [Cogito](https://www.freetoolsassociation.com/apps/cogito.html): 1992, Atreid Concept, Apple IIGS, Game
@@ -85,12 +93,6 @@
 - [Super Mario Bros](https://www.freetoolsassociation.com/apps/super-mario-bros.html): 1993, Lucas S., Apple IIGS, Game. Classic Nintendo game port
 - [Opale Demo](https://www.freetoolsassociation.com/apps/opale-demo.html): 1994, Brutal Deluxe, Apple IIGS, Demo
 - [Lemmings](https://www.freetoolsassociation.com/apps/lemmings.html): 1996, Brutal Deluxe, Apple IIGS, Game
-- [Gnarly Golf](https://www.freetoolsassociation.com/apps/gnarly-golf.html): Apple IIGS, Game
-- [GS Sales](https://www.freetoolsassociation.com/apps/gs-sales.html): Apple IIGS, Demo
-- [Marble Madness](https://www.freetoolsassociation.com/apps/marble-madness.html): Apple IIGS, Game
-- [Sensei](https://www.freetoolsassociation.com/apps/sensei.html): F.U.C.K., Apple IIGS, Game
-- [Skate Or Die](https://www.freetoolsassociation.com/apps/skate-or-die.html): Apple IIGS, Game
-- [ZanyGolf](https://www.freetoolsassociation.com/apps/zanygolf.html): Apple IIGS, Game
 
 ## PC demos
 

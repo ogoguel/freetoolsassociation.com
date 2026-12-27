@@ -61,6 +61,38 @@
    }
   },
   {
+   "id": "gs-sales",
+   "title": "GS Sales",
+   "year": 1986,
+   "genre": "Demo",
+   "collection": "other",
+   "label": "Apple",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "GS_Sales",
+   "highlight": false,
+   "shots": [],
+   "download": {
+    "file": "downloads/gs-sales.zip",
+    "size": 674277
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "GSSALES1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "GSSALES2.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
    "id": "sales-demo",
    "title": "Sales Demo",
    "year": 1986,
@@ -484,6 +516,64 @@
    }
   },
   {
+   "id": "marble-madness",
+   "title": "Marble Madness",
+   "year": 1988,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Electronic Arts",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Marble_Madness",
+   "highlight": false,
+   "shots": [
+    "media/apps/marble-madness/01.png"
+   ],
+   "download": {
+    "file": "downloads/marble-madness.zip",
+    "size": 242647
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "MARCRK.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "skate-or-die",
+   "title": "Skate Or Die",
+   "year": 1988,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Electronic Arts",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Skate_Or_Die",
+   "highlight": false,
+   "shots": [
+    "media/apps/skate-or-die/01.png"
+   ],
+   "download": {
+    "file": "downloads/skate-or-die.zip",
+    "size": 676525
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SOD.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
    "id": "speedy-smith",
    "title": "Speedy Smith",
    "year": 1988,
@@ -545,6 +635,35 @@
       "entry": "Test Drive (B).dsk",
       "drive": "flop2",
       "zipIndex": 1
+     }
+    ]
+   }
+  },
+  {
+   "id": "zanygolf",
+   "title": "ZanyGolf",
+   "year": 1988,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Electronic Arts",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "ZanyGolf",
+   "highlight": false,
+   "shots": [
+    "media/apps/zanygolf/01.png"
+   ],
+   "download": {
+    "file": "downloads/zanygolf.zip",
+    "size": 532653
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "ZANYGOLF.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
      }
     ]
    }
@@ -796,6 +915,40 @@
       "entry": "Fontrix 2.2mg",
       "drive": "flop3",
       "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "gnarly-golf",
+   "title": "Gnarly Golf",
+   "year": 1989,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Britannica Software",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Gnarly_Golf",
+   "highlight": false,
+   "shots": [
+    "media/apps/gnarly-golf/01.png"
+   ],
+   "download": {
+    "file": "downloads/gnarly-golf.zip",
+    "size": 334486
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "GGOLF1.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     },
+     {
+      "entry": "GGOLF2.2MG",
+      "drive": "flop4",
+      "zipIndex": 1
      }
     ]
    }
@@ -1839,6 +1992,35 @@
    }
   },
   {
+   "id": "sensei",
+   "title": "Sensei",
+   "year": 1991,
+   "genre": "Game",
+   "collection": "other",
+   "label": "Miami Software",
+   "platform": "Apple IIGS",
+   "description": "",
+   "legacy": "Sensei",
+   "highlight": false,
+   "shots": [
+    "media/apps/sensei/01.png"
+   ],
+   "download": {
+    "file": "downloads/sensei.zip",
+    "size": 371285
+   },
+   "emulator": {
+    "machine": "apple2gs",
+    "disks": [
+     {
+      "entry": "SENSEI.2MG",
+      "drive": "flop3",
+      "zipIndex": 0
+     }
+    ]
+   }
+  },
+  {
    "id": "space-shark",
    "title": "Space Shark",
    "year": 1991,
@@ -2376,94 +2558,35 @@
    }
   },
   {
-   "id": "gnarly-golf",
-   "title": "Gnarly Golf",
-   "year": null,
-   "genre": "Game",
-   "collection": "other",
-   "label": "",
-   "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "Gnarly_Golf",
-   "highlight": false,
-   "shots": [
-    "media/apps/gnarly-golf/01.png"
-   ],
-   "download": {
-    "file": "downloads/gnarly-golf.zip",
-    "size": 334486
-   },
-   "emulator": {
-    "machine": "apple2gs",
-    "disks": [
-     {
-      "entry": "GGOLF1.2MG",
-      "drive": "flop3",
-      "zipIndex": 0
-     },
-     {
-      "entry": "GGOLF2.2MG",
-      "drive": "flop4",
-      "zipIndex": 1
-     }
-    ]
-   }
-  },
-  {
-   "id": "gs-sales",
-   "title": "GS Sales",
-   "year": null,
+   "id": "xmas-demo-2026",
+   "title": "XMAS Demo 2026",
+   "year": 2026,
    "genre": "Demo",
-   "collection": "other",
-   "label": "",
+   "collection": "fta",
+   "label": "FTA/Claude",
    "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "GS_Sales",
-   "highlight": false,
-   "shots": [],
-   "download": {
-    "file": "downloads/gs-sales.zip",
-    "size": 674277
-   },
-   "emulator": {
-    "machine": "apple2gs",
-    "disks": [
-     {
-      "entry": "GSSALES1.2MG",
-      "drive": "flop3",
-      "zipIndex": 0
-     },
-     {
-      "entry": "GSSALES2.2MG",
-      "drive": "flop4",
-      "zipIndex": 1
-     }
-    ]
-   }
-  },
-  {
-   "id": "marble-madness",
-   "title": "Marble Madness",
-   "year": null,
-   "genre": "Game",
-   "collection": "other",
-   "label": "",
-   "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "Marble_Madness",
-   "highlight": false,
+   "description": "<p>Thirty-six years after the original <a href=\"apps/xmas-demo.html\">XMAS Demo</a>, here is a new one for the same machine: a stock Apple IIGS with 4 MB of RAM.\nThe code, the pictures and the music were made by Claude, Anthropic's AI. The tune is the \"Carol of the Bells\" (Shchedryk) by Mykola Leontovych.</p>\n<p>It brings recent graphics techniques to a 1986 computer, with most of the heavy computing done in advance: words drawn by a small neural network,\na snowy cabin with changing light, a liquid that spells XMAS, a fire, and a reindeer, a snowman, a gift and a Christmas tree drawn with Gaussian splatting.\nThe credit screen at the end lists the techniques and their authors.</p>\n<p>Loading takes a little over a minute (watch the garland light up), then the demo runs for about three minutes and starts again. There is nothing to press: just sit back and watch!</p>",
+   "legacy": "XMAS_Demo_2026",
+   "highlight": true,
    "shots": [
-    "media/apps/marble-madness/01.png"
+    "media/apps/xmas-demo-2026/01.png",
+    "media/apps/xmas-demo-2026/02.png",
+    "media/apps/xmas-demo-2026/03.png",
+    "media/apps/xmas-demo-2026/04.png",
+    "media/apps/xmas-demo-2026/05.png",
+    "media/apps/xmas-demo-2026/06.png",
+    "media/apps/xmas-demo-2026/07.png",
+    "media/apps/xmas-demo-2026/08.png"
    ],
    "download": {
-    "file": "downloads/marble-madness.zip",
-    "size": 242647
+    "file": "downloads/xmas-demo-2026.zip",
+    "size": 624578
    },
    "emulator": {
     "machine": "apple2gs",
     "disks": [
      {
-      "entry": "MARCRK.2MG",
+      "entry": "XMAS2026.2mg",
       "drive": "flop3",
       "zipIndex": 0
      }
@@ -2471,87 +2594,32 @@
    }
   },
   {
-   "id": "sensei",
-   "title": "Sensei",
-   "year": null,
+   "id": "flobynoid-2027",
+   "title": "Flobynoid 2027",
+   "year": 2027,
    "genre": "Game",
-   "collection": "other",
-   "label": "F.U.C.K.",
-   "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "Sensei",
-   "highlight": false,
+   "collection": "fta",
+   "label": "SSS",
+   "platform": "Apple II",
+   "description": "<p>Forty years later, <a href=\"apps/flobynoid.html\">Flobynoid</a> gets a new ball! The levels are those of the original game,\nbut the ball physics has been rewritten.</p>\n<p>In 1987, the ball always moved by exactly 2 pixels per frame. It now has separate horizontal and vertical speeds,\nwith fractions of a pixel: the farther from the center of the paddle you hit it, the flatter the angle, and it speeds up as the rally goes on.\nWith the \"2 balls\" bonus, each ball has its own speed.</p>\n<p>The first version needed a IIGS, with 65816 code. This one is plain 6502 code, squeezed into the space of the original routines:\nit runs on a stock 64K Apple II (II+ with a language card, IIe, IIc or IIGS).\nThe disk loader was fixed too: it relied on the exact timing of a real drive.</p>",
+   "legacy": "Flobynoid_2027",
+   "highlight": true,
    "shots": [
-    "media/apps/sensei/01.png"
+    "media/apps/flobynoid-2027/01.png",
+    "media/apps/flobynoid-2027/02.png",
+    "media/apps/flobynoid-2027/03.png",
+    "media/apps/flobynoid-2027/04.png"
    ],
    "download": {
-    "file": "downloads/sensei.zip",
-    "size": 371285
+    "file": "downloads/flobynoid-2027.zip",
+    "size": 59153
    },
    "emulator": {
-    "machine": "apple2gs",
+    "machine": "apple2e",
     "disks": [
      {
-      "entry": "SENSEI.2MG",
-      "drive": "flop3",
-      "zipIndex": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": "skate-or-die",
-   "title": "Skate Or Die",
-   "year": null,
-   "genre": "Game",
-   "collection": "other",
-   "label": "",
-   "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "Skate_Or_Die",
-   "highlight": false,
-   "shots": [
-    "media/apps/skate-or-die/01.png"
-   ],
-   "download": {
-    "file": "downloads/skate-or-die.zip",
-    "size": 676525
-   },
-   "emulator": {
-    "machine": "apple2gs",
-    "disks": [
-     {
-      "entry": "SOD.2MG",
-      "drive": "flop3",
-      "zipIndex": 0
-     }
-    ]
-   }
-  },
-  {
-   "id": "zanygolf",
-   "title": "ZanyGolf",
-   "year": null,
-   "genre": "Game",
-   "collection": "other",
-   "label": "",
-   "platform": "Apple IIGS",
-   "description": "",
-   "legacy": "ZanyGolf",
-   "highlight": false,
-   "shots": [
-    "media/apps/zanygolf/01.png"
-   ],
-   "download": {
-    "file": "downloads/zanygolf.zip",
-    "size": 532653
-   },
-   "emulator": {
-    "machine": "apple2gs",
-    "disks": [
-     {
-      "entry": "ZANYGOLF.2MG",
-      "drive": "flop3",
+      "entry": "FLOBYNOID2027.dsk",
+      "drive": "flop1",
       "zipIndex": 0
      }
     ]
