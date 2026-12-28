@@ -113,6 +113,12 @@ def app_page(a, prev, nxt):
     hd_note = ('<p class="note">Hard-disk image: it boots from an emulated IDE card in slot 7 and can take 30 seconds or so to load.</p>'
                if a.get("hardDisk") else "")
     prose = f'<div class="prose" style="margin-top:32px">{a["description"]}</div>' if a["description"] else ""
+    video = ""
+    if a.get("video"):
+        v = a["video"]
+        video = (f'<h2 class="section">{esc(v["title"])}</h2><video class="clip" controls playsinline preload="none" '
+                 f'poster="{esc(v["poster"])}" src="{esc(v["file"])}" aria-label="{esc(a["title"])}: {esc(v["title"])}"></video>'
+                 f'<p class="note">{esc(v["caption"])}</p>')
     shots = ""
     if len(a["shots"]) > 1:
         shots = '<h2 class="section">Screenshots</h2><div class="shots">' + "".join(
@@ -171,7 +177,7 @@ def app_page(a, prev, nxt):
       {prose}
     </div>
     <div class="hero-shot">{shot_html(a, a["title"])}</div>
-  </section>
+  </section>{video and chr(10) + '  ' + video}
   {shots}
   {eggs}
   <nav class="pager">{pager(prev, "prev")}{pager(nxt, "next")}</nav>

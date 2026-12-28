@@ -211,6 +211,13 @@
    },
    "emulator": {
     "machine": "apple2e",
+    "mouse": true,
+    "args": [
+     "-gameio",
+     "joy"
+    ],
+    "clickIsButton": true,
+    "keys": "Move the mouse to steer the paddle; click or press <kbd>Space</kbd> to launch the ball.",
     "disks": [
      {
       "entry": "flobynoid (2002).dsk",
@@ -2610,12 +2617,25 @@
     "media/apps/flobynoid-2027/03.png",
     "media/apps/flobynoid-2027/04.png"
    ],
+   "video": {
+    "title": "1987 vs 2027",
+    "file": "media/apps/flobynoid-2027/1987-vs-2027.mp4",
+    "poster": "media/apps/flobynoid-2027/1987-vs-2027.jpg",
+    "caption": "The original game and the 2027 version side by side, on the same level and played by the same autopilot. Sound: 1987 on the left, 2027 on the right."
+   },
    "download": {
     "file": "downloads/flobynoid-2027.zip",
     "size": 59153
    },
    "emulator": {
     "machine": "apple2e",
+    "mouse": true,
+    "args": [
+     "-gameio",
+     "joy"
+    ],
+    "clickIsButton": true,
+    "keys": "Move the mouse to steer the paddle; click or press <kbd>Space</kbd> to launch the ball.",
     "disks": [
      {
       "entry": "FLOBYNOID2027.dsk",

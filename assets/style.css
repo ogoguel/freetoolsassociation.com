@@ -208,3 +208,6 @@ kbd { font: 12px ui-monospace, monospace; padding: 1px 5px; border: 1px solid va
 .screen .dosbox-container { width: 100%; height: 100%; }
 .screen .dosbox-container canvas { width: 100% !important; height: 100% !important; image-rendering: pixelated; }
 .prose code { font: 14px ui-monospace, monospace; color: var(--accent); }
+
+/* ---- video on an app page */
+.clip { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 6px; }

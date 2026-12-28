@@ -6,7 +6,7 @@
 <title>Play · Free Tools Association</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/favicon.svg?v=f52a69291b" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=990bdc97b0">
+<link rel="stylesheet" href="assets/style.css?v=b5613dabff">
 </head>
 <body class="player">
 <div class="player-bar">
@@ -184,12 +184,20 @@ async function start() {
       onRuntimeInitialized: () => {
         overlay.remove();
         canvas.focus();
-        status(`Running. Click the screen to capture the keyboard${mouse ? " and mouse; <kbd>Esc</kbd> releases the mouse" : ""}. ${m.keys}`);
+        status(`Running. Click the screen to capture the keyboard${mouse ? " and mouse; <kbd>Esc</kbd> releases the mouse" : ""}. ${e.keys || m.keys}`);
         if (capture) capture.afterStart(FS, app, status);
       },
     };
     // emulators preventDefault() on mousedown; make sure the canvas keeps keyboard focus
     canvas.addEventListener("pointerdown", () => canvas.focus({ preventScroll: true }));
+    // This MAME build maps the first joystick button to keypad 0 only: send it for mouse clicks too
+    if (e.clickIsButton) {
+      const key = (type) => canvas.dispatchEvent(new KeyboardEvent(type,
+        { key: "0", code: "Numpad0", keyCode: 96, which: 96, location: 3, bubbles: true, cancelable: true }));
+      let down = false;
+      canvas.addEventListener("mousedown", (ev) => { if (ev.button === 0) { down = true; key("keydown"); } });
+      window.addEventListener("mouseup", (ev) => { if (ev.button === 0 && down) { down = false; key("keyup"); } });
+    }
     status("Starting MAME…");
     await new Promise((ok, ko) => {
       const s = document.createElement("script");
