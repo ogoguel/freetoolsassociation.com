@@ -27,6 +27,7 @@ COLLECTIONS = {  # keep in sync with COLLECTIONS in assets/site.js
     "fta": ("FTA", "./"),
     "other": ("Apple II & IIGS", "./?c=other"),
     "pc": ("PC", "./?c=pc"),
+    "beyond": ("2026 & beyond", "./?c=beyond"),
 }
 PLAY_ICON = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5v11l9.5-5.5z" fill="currentColor"/></svg>'
 FOOTER = """<footer class="site-footer"><div class="wrap">
@@ -206,7 +207,7 @@ def index_cards(apps):
 
 
 def sitemap(apps, today):
-    urls = ["", "?c=other", "?c=pc", "about.html"] + [page_url(a) for a in apps]
+    urls = ["", "?c=other", "?c=pc", "?c=beyond", "about.html"] + [page_url(a) for a in apps]
     body = "\n".join(f"  <url><loc>{esc(SITE + u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n'
 
@@ -225,10 +226,11 @@ def llms(apps):
         f"- [Apps]({SITE}): FTA productions, by year",
         f"- [Apple II & IIGS]({SITE}?c=other): other groups and publishers",
         f"- [PC]({SITE}?c=pc): the DELTA demos for the PC (1992–1993)",
+        f"- [2026 & beyond]({SITE}?c=beyond): new productions for the Apple IIGS",
         f"- [About]({SITE}about.html): the team, labels, membership cards, photos, press clippings, reviews and ads, underground crack screens",
         f"- [Catalog as JSON]({SITE}data/apps.json): machine-readable list of every title",
     ]
-    for key, heading in (("fta", "FTA productions"), ("other", "Other Apple II & IIGS programs"), ("pc", "PC demos")):
+    for key, heading in (("fta", "FTA productions"), ("other", "Other Apple II & IIGS programs"), ("pc", "PC demos"), ("beyond", "2026 & beyond")):
         lines += ["", f"## {heading}", ""]
         for a in (x for x in apps if x["collection"] == key):
             bits = ", ".join(str(x) for x in (a["year"], a["label"], a["platform"], a["genre"]) if x)

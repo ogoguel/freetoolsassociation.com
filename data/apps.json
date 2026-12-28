@@ -2562,7 +2562,7 @@
    "title": "XMAS Demo 2026",
    "year": 2026,
    "genre": "Demo",
-   "collection": "fta",
+   "collection": "beyond",
    "label": "FTA/Claude",
    "platform": "Apple IIGS",
    "description": "<p>Thirty-six years after the original <a href=\"apps/xmas-demo.html\">XMAS Demo</a>, here is a new one for the same machine: a stock Apple IIGS with 4 MB of RAM.\nThe code, the pictures and the music were made by Claude, Anthropic's AI. The tune is the \"Carol of the Bells\" (Shchedryk) by Mykola Leontovych.</p>\n<p>It brings recent graphics techniques to a 1986 computer, with most of the heavy computing done in advance: words drawn by a small neural network,\na snowy cabin with changing light, a liquid that spells XMAS, a fire, and a reindeer, a snowman, a gift and a Christmas tree drawn with Gaussian splatting.\nThe credit screen at the end lists the techniques and their authors.</p>\n<p>Loading takes a little over a minute (watch the garland light up), then the demo runs for about three minutes and starts again. There is nothing to press: just sit back and watch!</p>",

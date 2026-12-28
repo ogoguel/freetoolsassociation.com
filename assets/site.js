@@ -7,6 +7,8 @@ export const COLLECTIONS = {
     intro: "Games, demos and tools by other groups and publishers, from the FTA’s own disk boxes: Apple&nbsp;II classics, the original IIGS Sales Demo, and on to the last Brutal Deluxe releases." },
   pc: { name: "PC", title: "DELTA on the PC.",
     intro: "The demos developed for the PC between 1992 and 1993, signed DELTA. They run in your browser in DOSBox." },
+  beyond: { name: "2026 & beyond", title: "2026 &amp; beyond.",
+    intro: "New productions for the Apple&nbsp;IIGS, made decades after the originals. Play them in your browser, or download the disks." },
 };
 
 let cache;

@@ -7,6 +7,7 @@
 - [Apps](https://www.freetoolsassociation.com/): FTA productions, by year
 - [Apple II & IIGS](https://www.freetoolsassociation.com/?c=other): other groups and publishers
 - [PC](https://www.freetoolsassociation.com/?c=pc): the DELTA demos for the PC (1992–1993)
+- [2026 & beyond](https://www.freetoolsassociation.com/?c=beyond): new productions for the Apple IIGS
 - [About](https://www.freetoolsassociation.com/about.html): the team, labels, membership cards, photos, press clippings, reviews and ads, underground crack screens
 - [Catalog as JSON](https://www.freetoolsassociation.com/data/apps.json): machine-readable list of every title
 
@@ -55,7 +56,6 @@
 - [Oil Landers](https://www.freetoolsassociation.com/apps/oil-landers.html): 1991, FTA, Apple IIGS, Game. Stellar 7 like game!
 - [Zip NDA](https://www.freetoolsassociation.com/apps/zip-nda.html): 1991, FTA, Apple IIGS, Tool. Tool for the IIGS hardware acceleraor
 - [Noise Tracker](https://www.freetoolsassociation.com/apps/noise-tracker.html): 1992, FTA, Apple IIGS, Tool. The music from the Delta demo was composed on an Amiga, as there was no similar tool available of the IIGS.
-- [XMAS Demo 2026](https://www.freetoolsassociation.com/apps/xmas-demo-2026.html): 2026, FTA/Claude, Apple IIGS, Demo. Thirty-six years after the original XMAS Demo , here is a new one for the same machine: a stock Apple IIGS with 4 MB of RAM.
 - [Flobynoid 2027](https://www.freetoolsassociation.com/apps/flobynoid-2027.html): 2027, SSS, Apple II, Game. Forty years later, Flobynoid gets a new ball!
 
 ## Other Apple II & IIGS programs
@@ -99,3 +99,7 @@
 - [Blue Sky](https://www.freetoolsassociation.com/apps/blue-sky.html): 1992, DELTA, PC (MS-DOS), Demo. “Doomlike volumetric mapping!” Run it with /t bozonew.blk for the alternate texture, or /m without sound.
 - [DELTA PC disk](https://www.freetoolsassociation.com/apps/delta-pc.html): 1992, DELTA, PC (MS-DOS), Demo. The DELTA PC disk: a menu launching Blue Sky, X3D and the group’s smaller PC effects and intros.
 - [X3D](https://www.freetoolsassociation.com/apps/x3d.html): 1992, DELTA, PC (MS-DOS), Demo. “Multi-part mega demo on PC!” Run it with /m if the Sound Blaster player gives trouble.
+
+## 2026 & beyond
+
+- [XMAS Demo 2026](https://www.freetoolsassociation.com/apps/xmas-demo-2026.html): 2026, FTA/Claude, Apple IIGS, Demo. Thirty-six years after the original XMAS Demo , here is a new one for the same machine: a stock Apple IIGS with 4 MB of RAM.
