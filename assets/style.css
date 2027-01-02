@@ -211,3 +211,22 @@ kbd { font: 12px ui-monospace, monospace; padding: 1px 5px; border: 1px solid va
 
 /* ---- video on an app page */
 .clip { display: block; width: 100%; aspect-ratio: 16 / 9; background: #000; border: 1px solid var(--line); border-radius: 6px; }
+
+/* ---- iOS & Mac apps tab */
+.native { display: grid; gap: 64px; margin-top: 8px; }
+.native-item { display: grid; grid-template-columns: minmax(260px, 1fr) 2fr; gap: 32px; align-items: start; }
+.native-text h2 { margin: 0 0 12px; font-size: 22px; font-weight: 600; }
+.native-text p { margin: 0; color: var(--muted); }
+.native-text .actions { margin-top: 20px; }
+.native-shots { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 4px; }
+.native-shots button { padding: 0; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #000; cursor: zoom-in; flex: none; }
+.native-shots img { display: block; width: 100%; height: auto; }
+.native-shots .phone { width: 190px; border-radius: 18px; }
+.native-shots .wide { flex: 1 1 0; min-width: 260px; border-radius: 8px; }
+.native-shots .pixel img { image-rendering: pixelated; }
+@media (max-width: 760px) {
+  .native-item { grid-template-columns: 1fr; gap: 20px; }
+  .native-shots .phone { width: 150px; }
+}
+[hidden] { display: none !important; }
+

@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://www.freetoolsassociation.com/media/apps/nucleus/01.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/favicon.svg?v=f52a69291b" type="image/svg+xml">
-<link rel="stylesheet" href="assets/style.css?v=b5613dabff">
+<link rel="stylesheet" href="assets/style.css?v=711f8d6c44">
 </head>
 <body>
 <header class="site-header"><div class="wrap">
@@ -26,7 +26,7 @@
   <section class="hero">
     <h1 id="hero-title">Apple IIGS,<br>1987–1992.</h1>
     <p id="hero-intro">The demos, games and tools written by the Free Tools Association, back when the Apple&nbsp;IIGS was the place to be. Play every one of them in your browser, or download the original disks.</p>
-    <div class="actions">
+    <div class="actions" id="hero-actions">
       <a class="btn" href="https://apps.apple.com/app/activegs-best-of-fta/id405115025" target="_blank" rel="noopener">Best Of FTA for iPhone &amp; iPad</a>
       <a class="btn" href="https://github.com/ogoguel/activegs-ios/releases/latest" target="_blank" rel="noopener">ActiveGS &amp; Best Of FTA for Mac</a>
     </div>
@@ -270,6 +270,42 @@
 <!-- apps:end -->
 </div>
   <p class="empty" id="empty" hidden>Nothing matches that search.</p>
+  <section class="native" id="native" hidden>
+    <article class="native-item">
+      <div class="native-text">
+        <h2>Best Of FTA for iPhone &amp; iPad</h2>
+        <p>Every FTA demo, game and tool in one gallery, running in ActiveGS, the FTA’s Apple&nbsp;IIGS emulator. Touch joystick and keyboard, game controllers, hardware keyboards, and saved games in iCloud if you want them.</p>
+        <p class="note">Version&nbsp;2.0, shown here, is free. It is in testing and will replace the version now on the App Store.</p>
+        <div class="actions"><a class="btn primary" href="https://apps.apple.com/app/activegs-best-of-fta/id405115025" target="_blank" rel="noopener">View on the App Store</a></div>
+      </div>
+      <div class="native-shots">
+        <button class="phone" data-zoom="media/native/ios-bof-home.png"><img src="media/native/ios-bof-home.png" alt="Best Of FTA on iPhone: the gallery" loading="lazy"></button>
+        <button class="phone" data-zoom="media/native/ios-bof-details.png"><img src="media/native/ios-bof-details.png" alt="Best Of FTA on iPhone: the Nucleus page" loading="lazy"></button>
+        <button class="phone" data-zoom="media/native/ios-bof-player.png"><img src="media/native/ios-bof-player.png" alt="Best Of FTA on iPhone: Space Harrier Demo with the touch joystick" loading="lazy"></button>
+      </div>
+    </article>
+    <article class="native-item">
+      <div class="native-text">
+        <h2>ActiveGS &amp; Best Of FTA for Mac</h2>
+        <p>Free native apps for macOS&nbsp;15 or later, signed and notarized by Apple. The Mac keyboard becomes the Apple&nbsp;IIGS keyboard, the arrow keys and ⌘&nbsp;⌥ act as the joystick, and the game runs in a resizable or full-screen window. ActiveGS adds the FTA website and virtualapple.org catalogs of Apple&nbsp;IIGS and Apple&nbsp;II programs.</p>
+        <div class="actions"><a class="btn primary" href="https://github.com/ogoguel/activegs-ios/releases/latest" target="_blank" rel="noopener">Download from GitHub</a></div>
+      </div>
+      <div class="native-shots">
+        <button class="wide" data-zoom="media/native/mac-bof-gallery.png"><img src="media/native/mac-bof-gallery.png" alt="Best Of FTA on the Mac: the gallery" loading="lazy"></button>
+        <button class="wide pixel" data-zoom="media/native/mac-bof-harrier.png"><img src="media/native/mac-bof-harrier.png" alt="Space Harrier Demo running in the Mac app" loading="lazy"></button>
+      </div>
+    </article>
+    <article class="native-item">
+      <div class="native-text">
+        <h2>Source code</h2>
+        <p>ActiveGS is open source, under the GNU GPL. The repository builds ActiveGS and Best Of FTA for iPhone, iPad and Mac, with the emulator core as a Swift package. The README explains how to build them.</p>
+        <div class="actions"><a class="btn" href="https://github.com/ogoguel/activegs-ios" target="_blank" rel="noopener">Source on GitHub</a></div>
+      </div>
+      <div class="native-shots">
+        <button class="phone" data-zoom="media/native/ios-ags-gs.png"><img src="media/native/ios-ags-gs.png" alt="ActiveGS on iPhone: the Apple IIGS catalog of virtualapple.org" loading="lazy"></button>
+      </div>
+    </article>
+  </section>
 </main>
 
 <footer class="site-footer"><div class="wrap">
@@ -280,7 +316,7 @@
 </div></footer>
 
 <script type="module">
-import { loadApps, esc, metaLine, shotHtml, GENRES, COLLECTIONS, PLAY_ICON } from "./assets/site.js?v=1a3d676909";
+import { loadApps, esc, metaLine, shotHtml, lightbox, GENRES, COLLECTIONS, PLAY_ICON } from "./assets/site.js?v=1a3d676909";
 
 const apps = await loadApps();
 const grid = document.getElementById("grid");
@@ -290,11 +326,16 @@ const q = document.getElementById("q");
 const params = new URLSearchParams(location.search);
 // ?c=apple2 / ?c=apple2gs were separate tabs before they were merged
 const cParam = /^apple2(gs)?$/.test(params.get("c") || "") ? "other" : params.get("c");
-let coll = COLLECTIONS[cParam] ? cParam : "fta";
+// The "iOS & Mac apps" tab is not a collection: it shows the #native section instead of the grid.
+const NATIVE = { name: "iOS &amp; Mac apps", title: "On iPhone, iPad<br>and Mac.",
+  intro: "The FTA programs in native apps built on ActiveGS, the FTA’s Apple&nbsp;IIGS emulator: on the App Store for iPhone and iPad, as downloads for the Mac, and as source code on GitHub." };
+let coll = COLLECTIONS[cParam] || cParam === "apps" ? cParam : "fta";
 let genre = GENRES.includes(params.get("type")) ? params.get("type") : "All";
 
 tabs.innerHTML = Object.entries(COLLECTIONS).map(([k, c]) =>
-  `<button class="tab" data-c="${k}">${c.name}<span class="n">${apps.filter((a) => a.collection === k).length}</span></button>`).join("");
+  `<button class="tab" data-c="${k}">${c.name}<span class="n">${apps.filter((a) => a.collection === k).length}</span></button>`).join("") +
+  `<button class="tab" data-c="apps">${NATIVE.name}</button>`;
+lightbox(document.getElementById("native"));
 tabs.addEventListener("click", (e) => {
   const b = e.target.closest(".tab");
   if (!b) return;
@@ -328,10 +369,16 @@ function card(a) {
 }
 
 function render() {
-  const c = COLLECTIONS[coll];
+  const c = COLLECTIONS[coll] || NATIVE;
   document.getElementById("hero-title").innerHTML = c.title;
   document.getElementById("hero-intro").innerHTML = c.intro;
   tabs.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t.dataset.c === coll));
+  const native = coll === "apps";
+  document.getElementById("native").hidden = !native;
+  document.getElementById("hero-actions").hidden = native;
+  document.querySelector(".filters").hidden = native;
+  grid.hidden = native;
+  if (native) { document.getElementById("empty").hidden = true; return; }
   const inColl = apps.filter((a) => a.collection === coll);
   const genres = GENRES.filter((g) => inColl.some((a) => a.genre === g));
   if (!genres.includes(genre)) genre = "All";

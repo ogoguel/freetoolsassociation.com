@@ -8,6 +8,7 @@
 - [Apple II & IIGS](https://www.freetoolsassociation.com/?c=other): other groups and publishers
 - [PC](https://www.freetoolsassociation.com/?c=pc): the DELTA demos for the PC (1992–1993)
 - [2026 & beyond](https://www.freetoolsassociation.com/?c=beyond): new productions for the Apple IIGS
+- [iOS & Mac apps](https://www.freetoolsassociation.com/?c=apps): Best Of FTA for iPhone and iPad (App Store), ActiveGS and Best Of FTA for Mac (GitHub releases), and the source code
 - [About](https://www.freetoolsassociation.com/about.html): the team, labels, membership cards, photos, press clippings, reviews and ads, underground crack screens
 - [Catalog as JSON](https://www.freetoolsassociation.com/data/apps.json): machine-readable list of every title
 

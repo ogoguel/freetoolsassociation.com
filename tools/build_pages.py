@@ -214,7 +214,7 @@ def index_cards(apps):
 
 
 def sitemap(apps, today):
-    urls = ["", "?c=other", "?c=pc", "?c=beyond", "about.html"] + [page_url(a) for a in apps]
+    urls = ["", "?c=other", "?c=pc", "?c=beyond", "?c=apps", "about.html"] + [page_url(a) for a in apps]
     body = "\n".join(f"  <url><loc>{esc(SITE + u)}</loc><lastmod>{today}</lastmod></url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n'
 
@@ -234,6 +234,7 @@ def llms(apps):
         f"- [Apple II & IIGS]({SITE}?c=other): other groups and publishers",
         f"- [PC]({SITE}?c=pc): the DELTA demos for the PC (1992–1993)",
         f"- [2026 & beyond]({SITE}?c=beyond): new productions for the Apple IIGS",
+        f"- [iOS & Mac apps]({SITE}?c=apps): Best Of FTA for iPhone and iPad (App Store), ActiveGS and Best Of FTA for Mac (GitHub releases), and the source code",
         f"- [About]({SITE}about.html): the team, labels, membership cards, photos, press clippings, reviews and ads, underground crack screens",
         f"- [Catalog as JSON]({SITE}data/apps.json): machine-readable list of every title",
     ]
