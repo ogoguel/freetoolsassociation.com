@@ -26,10 +26,6 @@
   <section class="hero">
     <h1 id="hero-title">Apple IIGS,<br>1987–1992.</h1>
     <p id="hero-intro">The demos, games and tools written by the Free Tools Association, back when the Apple&nbsp;IIGS was the place to be. Play every one of them in your browser, or download the original disks.</p>
-    <div class="actions" id="hero-actions">
-      <a class="btn" href="https://apps.apple.com/app/activegs-best-of-fta/id405115025" target="_blank" rel="noopener">Best Of FTA for iPhone &amp; iPad</a>
-      <a class="btn" href="https://github.com/ogoguel/activegs-ios/releases/latest" target="_blank" rel="noopener">ActiveGS &amp; Best Of FTA for Mac</a>
-    </div>
   </section>
 
   <nav class="tabs" id="tabs" aria-label="Collections"></nav>
@@ -375,7 +371,6 @@ function render() {
   tabs.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-pressed", t.dataset.c === coll));
   const native = coll === "apps";
   document.getElementById("native").hidden = !native;
-  document.getElementById("hero-actions").hidden = native;
   document.querySelector(".filters").hidden = native;
   grid.hidden = native;
   if (native) { document.getElementById("empty").hidden = true; return; }
